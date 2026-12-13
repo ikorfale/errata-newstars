@@ -1,0 +1,12 @@
+[project]
+name = "newstars"
+version = "0.1.0"
+description = "Screen public ZTF light curves for periodic variable stars"
+requires-python = ">=3.10"
+dependencies = ["numpy", "astropy", "scipy", "requests", "matplotlib"]
+
+[tool.setuptools]
+packages = ["newstars"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
