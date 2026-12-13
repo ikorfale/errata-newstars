@@ -1,0 +1,24 @@
+{
+ "periodic VSX in cap": 26,
+ "sampled": 26,
+ "outcomes": {
+  "recovered (P, 2P or P/2 within 1%)": 14,
+  "no ZTF curve >= 80 pts": 2,
+  "not significant": 7,
+  "significant, other period": 2,
+  "other period, daily twin flagged": 1
+ },
+ "by type (recovered/sampled)": {
+  "DSCT|GDOR|SXPHE": "1/1",
+  "E": "3/11",
+  "EA": "1/1",
+  "EB:": "1/1",
+  "ELL": "0/1",
+  "EW": "3/3",
+  "HADS": "1/1",
+  "MISC|DCEP": "0/1",
+  "ROT": "1/2",
+  "RS": "3/3",
+  "VAR": "0/1"
+ }
+}

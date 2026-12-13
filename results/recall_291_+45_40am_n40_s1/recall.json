@@ -1,0 +1,22 @@
+{
+ "periodic VSX in cap": 580,
+ "sampled": 40,
+ "outcomes": {
+  "other period, daily twin flagged": 10,
+  "not significant": 12,
+  "recovered (P, 2P or P/2 within 1%)": 12,
+  "no ZTF curve >= 80 pts": 2,
+  "flagged as alias": 1,
+  "significant, other period": 3
+ },
+ "by type (recovered/sampled)": {
+  "ACV:": "0/1",
+  "BY": "4/6",
+  "E": "0/1",
+  "EA": "0/1",
+  "EW": "4/5",
+  "ROT": "3/24",
+  "RRAB": "1/1",
+  "SR": "0/1"
+ }
+}
