@@ -55,6 +55,8 @@ def test_shared_periods():
     assert shared_periods([1.0351, 1.0354, .63821]) == set()
     # a pair to 0.01 % is a systematic too (Kepler 291,+45: 0.1996745 / 0.1996747)
     assert shared_periods([.1996745, .1996747, .26485, .26516]) == {0, 1}
+    # the same star in g and r is one source, not a pair
+    assert shared_periods([.3594771, .3594761, .5], sources=[0, 0, 2]) == set()
 
 
 def test_skip_aliases_finds_signal_under_moon_peak():

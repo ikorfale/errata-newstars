@@ -120,7 +120,13 @@ def field(ra, dec, radius_arcmin, min_points=80, max_fap=1e-10, max_xmatch=40, t
     stages["no alias (1 d, 0.5 d, 29.5 d, harmonics, day+-Moon combinations; alias peaks skipped, next peak kept)"] = len(clean_)
     clean_after_alias = dict(clean_)
     keys = list(clean_)
-    shared = period.shared_periods([clean_[k][0].period for k in keys])
+    # one label per sky position (1.5"), so g and r of one star count as one source
+    centres = [np.array([float(np.median(clean_[k][1][x])) for x in ("ra", "dec")]) for k in keys]
+    labels = []
+    for i, c in enumerate(centres):
+        same = [labels[j] for j in range(i) if np.hypot((centres[j][0]-c[0])*np.cos(np.radians(c[1])), centres[j][1]-c[1])*3600 <= 1.5]
+        labels.append(same[0] if same else i)
+    shared = period.shared_periods([clean_[k][0].period for k in keys], sources=labels)
     clean_ = {k: clean_[k] for i, k in enumerate(keys) if i not in shared}
     stages["period not shared by >= 3 sources (0.1 %) or by 2 (0.01 %)"] = len(clean_)
     # g/r consistency: an object seen in both bands must give the same period within 1% in both

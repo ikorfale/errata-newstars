@@ -56,7 +56,7 @@ def alias_flags(period, tol=.0015):
     return "|".join(labels)
 
 
-def shared_periods(periods, rel=.001, min_count=3, pair_rel=1e-4):
+def shared_periods(periods, rel=.001, min_count=3, pair_rel=1e-4, sources=None):
     """Indices of periods that several sources in one field share.
 
     A real variable star rarely has the same period (to 0.1 %) as two
@@ -65,11 +65,14 @@ def shared_periods(periods, rel=.001, min_count=3, pair_rel=1e-4):
     apart both gave 0.199675 d, and Kepler's own light curves show < 0.003 ppt
     there against 5 ppt in ZTF (13 Dec). By chance, 25 log-uniform periods
     over 0.1-10 d give such a pair with probability ~1 %.
+    `sources` gives one label per period (a star seen in g and r is one source): counts are of
+    distinct sources, else the same star in two bands is a "pair" (it removed a known EA, 13 Dec).
     """
     p = np.asarray(periods, dtype=float)
-    return {i for i in range(len(p))
-            if np.sum(np.abs(p / p[i] - 1) <= rel) >= min_count
-            or np.sum(np.abs(p / p[i] - 1) <= pair_rel) >= 2}
+    src = list(range(len(p))) if sources is None else list(sources)
+    def count(i, tol):
+        return len({src[j] for j in np.flatnonzero(np.abs(p / p[i] - 1) <= tol)})
+    return {i for i in range(len(p)) if count(i, rel) >= min_count or count(i, pair_rel) >= 2}
 
 
 def folded_scatter(t, y, period):
