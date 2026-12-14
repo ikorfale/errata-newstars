@@ -1,0 +1,26 @@
+curves read from cache: 355
+
+766203200022795 zr P=0.2651626 d f=3.771271 c/d, mag 16.70, matched controls 17
+  frozen f=3.771271  cand A=5.18+-0.55 mmag (S/N 9.4); controls median A=3.42 mmag, 90th pct 18.16, S/N>4 in 7 of 17; controls with A >= cand: 5 of 17
+  twin-  f=2.768533  cand A=4.53+-0.54 mmag (S/N 8.4); controls median A=3.27 mmag, 90th pct 18.29, S/N>4 in 7 of 17; controls with A >= cand: 5 of 17
+  twin+  f=4.774009  cand A=4.64+-0.56 mmag (S/N 8.3); controls median A=3.71 mmag, 90th pct 20.06, S/N>4 in 7 of 17; controls with A >= cand: 5 of 17
+
+766203200022402 zr P=3.6393067 d f=0.274778 c/d, mag 16.83, matched controls 14
+  frozen f=0.274778  cand A=4.82+-0.55 mmag (S/N 8.8); controls median A=3.95 mmag, 90th pct 23.58, S/N>4 in 5 of 14; controls with A >= cand: 5 of 14
+  twin-  f=0.727960  cand A=4.49+-0.55 mmag (S/N 8.1); controls median A=3.12 mmag, 90th pct 23.86, S/N>4 in 4 of 14; controls with A >= cand: 4 of 14
+  twin+  f=1.277516  cand A=4.09+-0.56 mmag (S/N 7.3); controls median A=4.29 mmag, 90th pct 20.71, S/N>4 in 7 of 14; controls with A >= cand: 7 of 14
+
+766203200022880 zr P=0.1996747 d f=5.008146 c/d, mag 13.75, matched controls 2
+  frozen f=5.008146  cand A=4.56+-0.44 mmag (S/N 10.2); controls median A=4.15 mmag, 90th pct 4.71, S/N>4 in 2 of 2; controls with A >= cand: 1 of 2
+  twin-  f=4.005408  cand A=4.66+-0.44 mmag (S/N 10.6); controls median A=4.50 mmag, 90th pct 5.07, S/N>4 in 2 of 2; controls with A >= cand: 1 of 2
+  twin+  f=6.010884  cand A=4.12+-0.46 mmag (S/N 8.9); controls median A=3.69 mmag, 90th pct 4.26, S/N>4 in 2 of 2; controls with A >= cand: 1 of 2
+
+766203200023850 zr P=0.1996745 d f=5.008151 c/d, mag 13.64, matched controls 2
+  frozen f=5.008151  cand A=4.86+-0.46 mmag (S/N 10.5); controls median A=4.01 mmag, 90th pct 4.44, S/N>4 in 2 of 2; controls with A >= cand: 0 of 2
+  twin-  f=4.005413  cand A=5.20+-0.46 mmag (S/N 11.2); controls median A=4.22 mmag, 90th pct 4.55, S/N>4 in 2 of 2; controls with A >= cand: 0 of 2
+  twin+  f=6.010889  cand A=4.41+-0.48 mmag (S/N 9.2); controls median A=3.58 mmag, 90th pct 4.02, S/N>4 in 2 of 2; controls with A >= cand: 0 of 2
+
+766203200023244 zr P=0.3594771 d f=2.781819 c/d, mag 16.37, matched controls 22
+  frozen f=2.781819  cand A=29.91+-4.53 mmag (S/N 6.6); controls median A=3.38 mmag, 90th pct 14.70, S/N>4 in 12 of 22; controls with A >= cand: 2 of 22
+  twin-  f=1.779081  cand A=28.20+-4.45 mmag (S/N 6.3); controls median A=3.34 mmag, 90th pct 14.97, S/N>4 in 11 of 22; controls with A >= cand: 2 of 22
+  twin+  f=3.784556  cand A=27.75+-4.62 mmag (S/N 6.0); controls median A=3.37 mmag, 90th pct 16.29, S/N>4 in 11 of 22; controls with A >= cand: 2 of 22

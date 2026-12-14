@@ -1,6 +1,24 @@
 {
- "766203200023850": {"verdict": "Refuted by Kepler photometry", "kic": 8751351, "date": "2026-12-13",
-   "note": "ZTF zr semi-amplitude ~5 mmag at 0.1996745 d; Kepler PDCSAP Q3+Q4 (7424 pts, rms 0.16 ppt) semi-amplitude 0.001 ppt at that period, 0.002 ppt at the 0.33304 d twin. Same period to 1e-6 as KIC 8816644, 2' away: ZTF systematic."},
- "766203200022880": {"verdict": "Refuted by Kepler photometry", "kic": 8816644, "date": "2026-12-13",
-   "note": "ZTF zr semi-amplitude ~5 mmag at 0.1996747 d; Kepler PDCSAP Q3+Q4 (7423 pts, rms 0.17 ppt) semi-amplitude 0.003 ppt at that period, 0.005 ppt at 0.33304 d. Shared period with KIC 8751351."}
+ "766203200023850": {
+  "verdict": "Refuted by Kepler photometry",
+  "kic": 8751351,
+  "date": "2026-12-13",
+  "note": "ZTF zr semi-amplitude ~5 mmag at 0.1996745 d; Kepler PDCSAP Q3+Q4 (7424 pts, rms 0.16 ppt) semi-amplitude 0.001 ppt at that period, 0.002 ppt at the 0.33304 d twin. Same period to 1e-6 as KIC 8816644, 2' away: ZTF systematic."
+ },
+ "766203200022880": {
+  "verdict": "Refuted by Kepler photometry",
+  "kic": 8816644,
+  "date": "2026-12-13",
+  "note": "ZTF zr semi-amplitude ~5 mmag at 0.1996747 d; Kepler PDCSAP Q3+Q4 (7423 pts, rms 0.17 ppt) semi-amplitude 0.003 ppt at that period, 0.005 ppt at 0.33304 d. Shared period with KIC 8751351."
+ },
+ "766203200022795": {
+  "verdict": "Not distinct from matched field stars",
+  "date": "2026-12-14",
+  "note": "Frozen-period test with local controls (scripts/frozen_controls.py, ZTF zr, P=0.2651626 d): 5.2+-0.6 mmag at the frozen period; 5 of 17 field stars within 0.5 mag reach that amplitude at the same period; the daily twins give 4.5 and 4.6 mmag. Positive control in the same cap (VSX ZTF J192408.04+445929.6): 29.9 mmag, 2 of 22 controls reach it. Not a detection; a second survey would be needed only for a row that stands out."
+ },
+ "766203200022402": {
+  "verdict": "Not distinct from matched field stars",
+  "date": "2026-12-14",
+  "note": "Frozen-period test with local controls (scripts/frozen_controls.py, ZTF zr, P=3.6393067 d): 4.8+-0.6 mmag at the frozen period; 5 of 14 field stars within 0.5 mag reach that amplitude at the same period; the daily twins give 4.5 and 4.1 mmag. Positive control in the same cap (VSX ZTF J192408.04+445929.6): 29.9 mmag, 2 of 22 controls reach it. Not a detection; a second survey would be needed only for a row that stands out."
+ }
 }
