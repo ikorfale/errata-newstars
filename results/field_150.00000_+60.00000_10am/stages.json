@@ -1,0 +1,13 @@
+{
+ "tiles IRSA did not serve (skipped)": 0,
+ "objects in cap": 3610,
+ "object-filter curves >= 80 good points": 904,
+ "FAP < 1e-10": 2,
+ "no alias (1 d, 0.5 d, 29.5 d, harmonics, day+-Moon combinations; alias peaks skipped, next peak kept)": 2,
+ "period not shared by >= 3 sources (0.1 %) or by 2 (0.01 %)": 2,
+ "g/r periods agree (or one band only)": 2,
+ "cross-matched (top 40 by power)": 2,
+ "no VSX/Gaia-var/Chen/ATLAS entry within 3 arcsec": 2,
+ "Gaia target found, no bright neighbour within 5 arcsec": 2,
+ "no daily twin >= 0.8 of the peak (else: ambiguous)": 0
+}
