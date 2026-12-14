@@ -20,5 +20,15 @@
   "verdict": "Not distinct from matched field stars",
   "date": "2026-12-14",
   "note": "Frozen-period test with local controls (scripts/frozen_controls.py, ZTF zr, P=3.6393067 d): 4.8+-0.6 mmag at the frozen period; 5 of 14 field stars within 0.5 mag reach that amplitude at the same period; the daily twins give 4.5 and 4.1 mmag. Positive control in the same cap (VSX ZTF J192408.04+445929.6): 29.9 mmag, 2 of 22 controls reach it. Not a detection; a second survey would be needed only for a row that stands out."
+ },
+ "817103200017258": {
+  "verdict": "Not periodic: signal carried by 5 bright points",
+  "date": "2026-12-14",
+  "note": "ZTF zg, mag 19.76, 188 pts, P=0.1149838 d. Frozen-period fit 770+-75 mmag (S/N 10.3), 0 of 57 matched field stars reach it; but the 5 points brighter than median-3*MAD (5 different nights) carry it: without them 186+-57 mmag (S/N 3.3), LS power at P 0.056, FAP 0.997. Best clipped peak 1.035 d = daily alias. Flaring or bad-subtraction source, not a periodic candidate."
+ },
+ "817103200000562": {
+  "verdict": "Not distinct from matched field stars",
+  "date": "2026-12-14",
+  "note": "ZTF zg, mag 20.15, 509 pts, P=0.3368377 d: 83+-9 mmag at the frozen period, 15 of 67 field stars within 0.5 mag reach that amplitude, 34 of 67 have S/N>4 there; daily twin 1.966 c/d gives 80+-9 (ambiguous). Without 12 bright points: 56+-8 mmag."
  }
 }

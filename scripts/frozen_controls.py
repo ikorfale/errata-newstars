@@ -61,6 +61,16 @@ def main():
                   "S/N>4 in %d of %d; controls with A >= cand: %d of %d"
                   % (lab, f, 1e3 * a, 1e3 * da, a / da, 1e3 * np.median(ca[:, 0]), 1e3 * np.percentile(ca[:, 0], 90),
                      int((snr > 4).sum()), len(ctrl), rank, len(ctrl)))
+        # Bright-outlier check (14.12, 817103200017258): a few flare-like points can carry a sinusoid fit and the
+        # control ranking. Refit the candidate without points brighter than median - 3*MAD (fainter points are
+        # kept: eclipses are real). Diagnostic only; if the S/N collapses, the "period" was those points.
+        t, y, e = data[(oid, flt)][:3]
+        mad = 1.4826 * np.median(np.abs(y - np.median(y)))
+        keep = y >= np.median(y) - 3 * mad
+        if (~keep).sum() and keep.sum() > 10:
+            a, da = amp(t[keep], y[keep], e[keep], f0)
+            print("  clip   %d bright points (>3 MAD) on %d nights removed: cand A=%.2f+-%.2f mmag (S/N %.1f) at the frozen f"
+                  % ((~keep).sum(), len(set(np.floor(t[~keep]))), 1e3 * a, 1e3 * da, a / da))
 
 
 if __name__ == "__main__":
