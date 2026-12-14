@@ -7,7 +7,9 @@ matched control (same cap and filter, +-0.5 mag) goes through the same search th
 peak. Leave-one-out (theone): each control in turn is scored against the others with the same rule
 (power >= candidate-style threshold = max power of the remaining controls), giving how often the rule would send a
 constant-looking star to follow-up. Reads only cached tiles.
-usage: selection_controls.py RA DEC RADIUS_ARCMIN OID:FILTER [...]"""
+usage: [TILE=0.75] selection_controls.py RA DEC RADIUS_ARCMIN OID:FILTER [...]
+(the Kepler cap: TILE=0.75 ... 291 45 2.14286 766203200022795:zr 766203200022402:zr; TILE must match the screen run
+or the cached tiles are not found)"""
 import os
 import sys
 import numpy as np
@@ -15,6 +17,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.environ["NEWSTARS_FIELD_BUDGET"] = "0"
 from newstars.ztf import fetch_field
 from newstars import period
+
+MIN_STRICT = 8
 
 
 def main():
@@ -57,6 +61,21 @@ def main():
         # leave-one-out (theone): the screen's rule (FAP < 1e-10, no alias) applied to each matched control
         hit = [k for k, f in zip(ctrl, cf) if f.fap < 1e-10 and not f.aliases]
         print("  screen rule (FAP < 1e-10, no alias) passes %d of %d matched controls" % (len(hit), len(ctrl)))
+        # theone #138833: second, stricter match on sampling regime (point count and time coverage), so the rank
+        # does not compare a 1470-point curve with 80-point ones. Known variables stay in (positive control).
+        # Fewer than MIN_STRICT controls -> rank reported as unresolved, not borrowed from the broad set.
+        n0 = len(data[key][0]); span0 = np.ptp(data[key][0])
+        strict = [(k, f) for k, f in zip(ctrl, cf)
+                  if 0.8 <= len(data[k][0]) / n0 <= 1.25 and 0.8 <= np.ptp(data[k][0]) / span0 <= 1.25]
+        print("  strict match (+-0.5 mag, n %d within x0.8-1.25, span %.0f d within x0.8-1.25): %d of %d controls"
+              % (n0, span0, len(strict), len(ctrl)))
+        if len(strict) < MIN_STRICT:
+            print("  strict rank: UNRESOLVED (fewer than %d controls)" % MIN_STRICT)
+        else:
+            sf = np.array([f.fap for _, f in strict]); ns = int((sf <= c.fap).sum())
+            print("  strict: controls with FAP <= candidate's: %d of %d -> rank %d of %d (p ~ %.2f); "
+                  "screen rule passes %d of %d" % (ns, len(strict), ns + 1, len(strict) + 1, (ns + 1) / (len(strict) + 1),
+                                                  int(sum(f.fap < 1e-10 and not f.aliases for _, f in strict)), len(strict)))
 
 if __name__ == "__main__":
     main()
