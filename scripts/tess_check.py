@@ -59,12 +59,8 @@ def prepare(t, pixels, xy):
     return t, signal - q @ (q.T @ signal), q, int(inside.sum())
 
 
-def evaluate(parts, period):
-    """Compare at a frozen frequency to local noise one Rayleigh bin apart."""
-    span = np.ptp(np.concatenate([p[0] for p in parts]))
-    if 1/period < 1/3:
-        return dict(period=period, status="outside detrended band")
-    freq = 1/period + np.arange(-18, 19)/span
+def amplitude_grid(parts, freq):
+    """Fit the aperture at each frequency after projecting off nuisance terms."""
     gram = np.zeros((len(freq), 2, 2))
     rhs = np.zeros((len(freq), 2))
     for t, response, q, _ in parts:
@@ -75,7 +71,15 @@ def evaluate(parts, period):
         gram += wave.swapaxes(1, 2) @ wave
         rhs += wave.swapaxes(1, 2) @ response
     beta = np.linalg.solve(gram, rhs[..., None])[..., 0]
-    amps = np.linalg.norm(beta, axis=1)
+    return np.linalg.norm(beta, axis=1)
+
+
+def evaluate(parts, period):
+    """Compare at a frozen frequency to local noise one Rayleigh bin apart."""
+    span = np.ptp(np.concatenate([p[0] for p in parts]))
+    if 1/period < 1/3:
+        return dict(period=period, status="outside detrended band")
+    amps = amplitude_grid(parts, 1/period + np.arange(-18, 19)/span)
     local = np.delete(amps, 18)
     return dict(period=period, status="tested", amplitude_e_per_s=amps[18],
                 nearby_median_e_per_s=np.median(local), ratio=amps[18]/np.median(local),
