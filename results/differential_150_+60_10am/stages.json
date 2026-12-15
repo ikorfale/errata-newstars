@@ -1,0 +1,30 @@
+{
+  "caps": [
+    [
+      150.0,
+      60.0,
+      10.0
+    ]
+  ],
+  "tile_arcmin": 2.0,
+  "missed_tiles": [],
+  "objects": 3610,
+  "input_curves": 904,
+  "searched": 899,
+  "significant": 11,
+  "outcomes": {
+    "below significance": 888,
+    "ambiguous cadence": 3,
+    "insufficient data": 5,
+    "common in controls": 2,
+    "unstable phase": 5,
+    "passed": 1
+  },
+  "catalogue": {
+    "candidate": 1
+  },
+  "unavailable_vsx_caps": [],
+  "periodic_vsx": 0,
+  "passed_vsx": 0,
+  "recovered_vsx": 0
+}

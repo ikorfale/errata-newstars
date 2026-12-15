@@ -1,0 +1,61 @@
+{
+  "caps": [
+    [
+      291.0,
+      45.0,
+      2.14286
+    ]
+  ],
+  "tile_arcmin": 0.75,
+  "missed_tiles": [
+    [
+      291.00728977908796,
+      44.99702357367669
+    ],
+    [
+      290.99271022091204,
+      44.99702357367669
+    ],
+    [
+      291.0,
+      45.01785716666666
+    ],
+    [
+      291.00863479580477,
+      44.98321942686363
+    ],
+    [
+      290.9913652041953,
+      44.98321942686363
+    ],
+    [
+      291.03128965178746,
+      45.01991035704458
+    ],
+    [
+      290.98287242954416,
+      45.02718760956609
+    ]
+  ],
+  "objects": 814,
+  "input_curves": 355,
+  "searched": 347,
+  "significant": 51,
+  "outcomes": {
+    "below significance": 296,
+    "common in controls": 32,
+    "no replication": 2,
+    "unstable phase": 9,
+    "passed": 3,
+    "ambiguous cadence": 4,
+    "insufficient data": 8,
+    "unconfirmed single band": 1
+  },
+  "catalogue": {
+    "known": 3
+  },
+  "unavailable_vsx_caps": [],
+  "periodic_vsx": 3,
+  "passed_vsx": 1,
+  "recovered_vsx": 1
+}

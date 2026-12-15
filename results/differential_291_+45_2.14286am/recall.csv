@@ -1,0 +1,4 @@
+name,type,vsx_period,curves,passed,recovered,period,fractional_error,stages
+ZTF J192408.04+445929.6,EA,0.359478,3,True,True,0.3594773897291253,1.6976584790162619e-06,passed | passed | passed
+KIC 8816790,E,0.245856,2,False,False,,,unstable phase | ambiguous cadence
+KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance

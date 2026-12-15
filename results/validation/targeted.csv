@@ -1,0 +1,67 @@
+sample,legacy,name,type,vsx_period,curves,passed,recovered,period,fractional_error,stages
+100,True,Gaia DR3 3372009369899362432,E,0.228872,3,True,True,0.11443507696467546,8.065952362357187e-06,passed | passed | below significance
+100,False,EPIC 202093873,VAR,8.697257,0,False,False,,,no curve
+100,True,ASASSN-V J063901.19+201356.2,EA,3.3608,3,True,True,3.3610704446370887,8.047031572511187e-05,passed | passed | below significance
+100,False,Gaia DR3 3372039404606732288,E,2.42136,3,False,False,,,below significance | below significance | below significance
+100,True,Gaia DR3 3371968657905760768,DSCT|GDOR|SXPHE,0.092397,3,True,True,0.09239758896299902,6.37426538752095e-06,passed | passed | passed
+100,True,ZTF J064011.87+194939.2,EW,0.2743492,3,True,True,0.13717308516854365,1.1043090020756985e-05,passed | passed | passed
+100,False,ASASSN-V J064108.73+195553.0,ROT,27.283,3,False,False,,,below significance | below significance | below significance
+100,True,ZTF J063955.45+194355.8,HADS,0.0653679,3,True,True,0.13073753626212203,1.328069375050589e-05,passed | passed | passed
+100,False,ASAS J063930+2018.6,MISC|DCEP,40.55,1,False,False,,,below significance
+100,True,ZTF J063921.23+194340.3,EW,0.2923812,3,True,True,0.14618884760738493,1.1987040309469066e-05,passed | passed | passed
+100,False,GSC 01337-01139,ELL,1.21163,0,False,False,,,no curve
+100,False,Gaia DR3 3372012805873401472,E,4.44175,3,False,False,,,below significance | below significance | below significance
+100,False,V0441 Gem,RS,17.9,1,True,False,18.075806414378082,0.009821587395423714,passed
+100,False,Gaia DR3 3372043901439177472,E,0.92643,2,False,False,,,below significance | below significance
+100,True,ZTF J063950.71+195706.3,RS,0.7977737,3,True,True,0.7979148415935148,0.00017691933629149226,passed | passed | passed
+100,False,ASASSN-V J064002.31+200945.2,ROT,15.175,3,True,False,15.20871962099537,0.0022220508069434874,passed | passed | passed
+100,False,Gaia DR3 3371983222136386560,E,4.21879,3,False,False,,,below significance | no replication | below significance
+100,True,ZTF J064012.81+194250.9,RS,0.3280197,3,True,True,0.656082621221873,6.588205201230046e-05,passed | passed | passed
+100,True,Gaia DR3 3371970788209278976,E,0.311354,3,True,True,0.31135290686409556,3.5109101038655055e-06,passed | passed | passed
+100,False,Gaia DR3 3372036930705618560,E,0.95219,3,True,True,0.9521891386681349,9.045798265994165e-07,passed | passed | passed
+100,False,Gaia DR3 3371982912898731904,E,8.5206,3,False,False,,,below significance | below significance | below significance
+100,False,Gaia DR3 3371961236199488384,E,13.3301,3,False,False,,,below significance | unstable phase | below significance
+100,True,Gaia DR3 3372009335539605760,E,0.329301,3,True,True,0.16465111044217293,3.7075026977362313e-06,passed | passed | below significance
+100,True,ZTF J064006.79+200525.2,EW,0.3403648,3,True,True,0.34036628572625327,4.365099602665623e-06,passed | passed | passed
+100,True,ZTF J063932.14+200715.9,EB:,20.5603591,3,True,True,10.273228978820223,0.0006761137921736937,passed | passed | passed
+100,False,Gaia DR3 3371962881173304448,E,2.4208,3,False,False,,,below significance | below significance | below significance
+291,False,KIC 8428347,BY,24.806,3,False,False,,,ambiguous cadence | ambiguous cadence | insufficient data
+291,False,KIC 8685913,ROT,22.702,3,False,False,,,no replication | below significance | below significance
+291,True,ZTF J192302.26+451812.2,BY,0.6782608,3,True,True,0.6782148621566921,6.772887849015863e-05,ambiguous cadence | passed | below significance
+291,False,KIC 9019435,BY,3.024,3,True,False,3.0281062822016227,0.0013578975534467297,unstable phase | passed | below significance
+291,False,KIC 9017907,ROT,20.702,3,False,False,,,unstable phase | below significance | below significance
+291,True,ZTF J192311.94+452345.2,EW,0.2616096,3,True,True,0.1308047210952139,6.032254633581147e-07,passed | passed | passed
+291,True,ZTF J192212.85+444941.6,EW,0.246613,3,True,True,0.12330490199100856,1.2959649259625117e-05,passed | passed | passed
+291,False,V2079 Cyg,ACV:,1.08799,0,False,False,,,no curve
+291,False,KIC 8881158,ROT,14.17,3,False,False,,,below significance | unstable phase | below significance
+291,False,KID 08685306,EW,0.80804,0,False,False,,,no curve
+291,False,KIC 8429890,ROT,27.319,2,False,False,,,unstable phase | below significance
+291,False,KIC 8555749,ROT,24.809,3,False,False,,,ambiguous cadence | unstable phase | below significance
+291,True,1SWASP J192639.95+450027.0,RRAB,0.738574,2,True,True,0.7385747567252957,1.0245761370430984e-06,passed | passed
+291,False,ZTF J192307.55+452248.4,EA,0.4905171,3,True,True,0.24524784124350357,4.3663132218707545e-05,passed | passed | below significance
+291,False,KIC 8814813,ROT,34.783,2,False,False,,,no replication | unstable phase
+291,False,Gaia DR3 2127407360252103296,E,8.7737,2,False,False,,,below significance | no replication
+291,True,ZTF J192358.73+452950.9,EW,0.3140714,3,True,True,0.157035396202398,1.934576672635302e-06,passed | passed | passed
+291,False,KIC 8749718,ROT,25.126,2,False,False,,,no replication | unstable phase
+291,False,KIC 8750420,ROT,7.68,2,False,False,,,below significance | unstable phase
+291,True,ZTF J192544.94+450118.4,EW,0.4142694,2,True,True,0.2071325193028766,1.0527917936542508e-05,passed | passed
+291,False,KIC 8818096,ROT,18.471,2,False,False,,,no replication | unstable phase
+291,False,KIC 8818439,ROT,16.479,3,False,False,,,below significance | unstable phase | insufficient data
+291,False,KIC 8815006,ROT,20.621,2,False,False,,,ambiguous cadence | unstable phase
+291,False,KIC 8492542,ROT,12.476,3,False,False,,,no replication | below significance | insufficient data
+291,False,KIC 8951867,ROT,22.795,2,False,False,,,below significance | below significance
+291,False,KIC 9153823,ROT,1.446,2,True,False,1.4380408563753588,0.005504248703071313,passed | passed
+291,False,KIC 9018449,ROT,4.079,3,True,False,1.3243103719322025,0.35066909932228363,passed | passed | insufficient data
+291,False,KIC 8750129,ROT,32.357,3,False,False,,,no replication | unstable phase | below significance
+291,False,ZTF J192526.85+442538.8,BY,3.7660508,2,True,False,3.7713130187361417,0.0013972776830684097,passed | passed
+291,False,GSC 03543-00865,SR,105.4,2,True,False,0.9881227454575829,0.9812500427806911,passed | passed
+291,False,KIC 9216231,ROT,22.395,3,False,False,,,weak counterpart | below significance | insufficient data
+291,False,ZTF J192416.15+444526.8,BY,2.6236654,3,True,False,2.6343657948513473,0.004078414439336431,passed | passed | below significance
+291,False,KIC 9021921,ROT,16.236,3,False,False,,,unstable phase | unstable phase | insufficient data
+291,True,ZTF J192637.36+452516.2,BY,9.5092048,3,True,True,9.512217686686292,0.00031683897335899047,passed | passed | below significance
+291,False,KIC 8951217,ROT,8.96,2,False,False,,,unstable phase | below significance
+291,False,KIC 8493268,ROT,27.274,3,False,False,,,no replication | below significance | below significance
+291,False,KIC 8494489,ROT,8.856,2,False,False,,,no replication | no replication
+291,False,KIC 9153363,ROT,14.175,2,False,False,,,ambiguous cadence | below significance
+291,False,KIC 8686086,ROT,7.423,2,False,False,,,no replication | ambiguous cadence
+291,False,KIC 9152299,ROT,20.068,3,False,False,,,ambiguous cadence | ambiguous cadence | below significance
