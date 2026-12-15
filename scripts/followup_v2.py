@@ -67,7 +67,7 @@ def survey(data, periods):
     return report
 
 
-def ztf_fit(raw, periods):
+def ztf_fit(raw, periods, mean):
     """Share a frequency, give each filter a waveform and each OID a mean."""
     c = vstack([ensemble.robust_curve(group) for group in raw.group_by("oid").groups])
     data = table_data(c)
@@ -86,7 +86,29 @@ def ztf_fit(raw, periods):
     # A sensitivity check retains brightenings and takes quoted errors literally.
     uncut = compare(*table_data(raw), periods, groups=raw["oid"], split=True)
     report["no_robust_cleaning"] = uncut
+    # Detection near the flux limit can preferentially select bright phases.
+    # Restrict by image depth, independently of the observed target magnitude.
+    reference = np.where(raw["filtercode"] == "zg", float(mean["gMeanPSFMag"]),
+                         float(mean["rMeanPSFMag"]))
+    deep = raw[raw["limitmag"] >= reference+.30]
+    report["depth_margin_mag"] = .30
+    report["deeper_images"] = compare(*table_data(deep), periods, groups=deep["oid"], split=True)
     return report
+
+
+def sx_phe(periods, g, mu, latitude):
+    """Conditional predictions, assuming fundamental pulsation and zero extinction."""
+    rows = []
+    for p in periods:
+        color = .247*np.log10(p)+.342
+        absolute = -2.719*np.log10(p)-.529
+        kpc = 10**((g-absolute)/5-2)
+        rows.append(dict(period_days=p, predicted_g_minus_r=color, absolute_g=absolute,
+                         kpc=kpc, z_kpc=kpc*np.sin(np.deg2rad(latitude)),
+                         transverse_km_s=4.74047*mu*kpc))
+    return dict(source="https://arxiv.org/pdf/2303.07554", equations=[1, 6],
+                assumptions="fundamental mode, zero extinction, PS1 mean g",
+                rms_color_mag=.049, rms_absolute_g_mag=.135, trials=rows)
 
 
 def main():
@@ -104,9 +126,14 @@ def main():
                   gaia=gaia_field(ra, dec, gid), has_epoch_photometry=gaia["has_epoch_photometry"],
                   ps1_mean=mean, ps1_raw=len(det), ps1_arcsec=distance,
                   ps1_g_minus_r=float(mean["gMeanPSFMag"])-float(mean["rMeanPSFMag"]),
-                  ztf=ztf_fit(ztf, periods), ps1=survey(ps1, periods),
+                  ztf=ztf_fit(ztf, periods, mean), ps1=survey(ps1, periods),
                   crts=survey(table_data(css), periods), ptf=survey(ptf, periods),
                   ptf_source=dict(meta, cache=path.name), tess=coverage(first, periods))
+    # Compare the same colours as ZTF without adding independent votes.
+    gr = np.isin(ps1[3], [1, 2])
+    report["ps1_gr_only"] = survey(tuple(x[gr] for x in ps1), periods)
+    report["sx_phe_hypothesis"] = sx_phe(periods, float(mean["gMeanPSFMag"]),
+                                          report["gaia"]["pm_mas_yr"], report["gaia"]["galactic_b_deg"])
     (OUT/f"{OID}_v2.json").write_text(json.dumps(report, indent=2, allow_nan=False)+"\n")
     for key in ("ztf", "ps1", "crts", "ptf"):
         print(key, [(round(t["minutes"], 2), round(t["delta_to_best"], 2), round(t["alias_tail"], 5))

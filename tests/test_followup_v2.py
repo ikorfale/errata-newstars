@@ -45,3 +45,23 @@ def test_different_fields_share_amplitudes_but_have_separate_zeropoints():
     assert r["dof"] == len(t)-8 and r["trials"][0]["fit_chi2"] < 1e-7
     assert r["trials"][0]["amplitudes"]["0"]["semi_mag"] == pytest.approx(.12)
     assert r["trials"][0]["amplitudes"]["1"]["semi_mag"] == pytest.approx(.07)
+
+
+def test_sx_phe_predictions_are_conditional_on_period_and_apparent_magnitude():
+    from scripts.followup_v2 import sx_phe
+    r = sx_phe([.05], 20., 2., 30.)["trials"][0]
+    assert r["predicted_g_minus_r"] == pytest.approx(.02065, abs=.0001)
+    assert r["absolute_g"] == pytest.approx(3.009, abs=.001)
+    assert r["z_kpc"] == pytest.approx(.5*r["kpc"])
+    assert r["transverse_km_s"] == pytest.approx(9.48094*r["kpc"])
+
+
+def test_fold_plot_preserves_the_wave_across_groups_and_skips_empty_bins():
+    from scripts.folds_v2 import binned
+    phase = np.array([0., .25, .50, 0., .25, .50])
+    group = np.array([1, 1, 1, 2, 2, 2])
+    y = 10*group + .2*np.cos(2*np.pi*phase)
+    data = binned(2450000.+phase, y, np.full(6, .1), group, 1.,
+                  dict(semi_mag=.2, phase_rad=0.))
+    np.testing.assert_allclose(data[1], [.2, 0., -.2], atol=1.e-12)
+    np.testing.assert_allclose(data[2], .1/np.sqrt(2))
