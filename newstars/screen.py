@@ -108,25 +108,29 @@ class Field:
         measurements.update(self.measure(key, fit.ls_period))
         return dict(measurements, status=decision(measurements))
 
+    def evaluate(self, key, fit_curve=blind_fit):
+        """Blind decision for one primary, retaining the full comparison field."""
+        if key not in self.eligible:
+            return dict(status="insufficient data")
+        curve = self.curves[key]
+        fit = fit_curve(curve)
+        best = self.assess(key, fit)
+        # A rejected cadence peak may hide a second signal. Try the legacy
+        # non-alias nomination once, with exactly the same evidence tests.
+        if fit.aliases and fit.fap < 1e-10 and best["status"] != "passed":
+            alternate = blind_fit(curve, skip_aliases=True)
+            if not alternate.aliases:
+                trial = self.assess(key, alternate)
+                if trial["status"] == "passed":
+                    trial.update(retry_period=alternate.period,
+                                 retry_status=f"accepted after {fit.period:.8g} d ({best['status']})")
+                    return trial
+                best.update(retry_period=alternate.period, retry_status=trial["status"])
+        return best
+
     def screen(self, fit_curve=blind_fit):
         for key, row in self.rows.items():
-            if key not in self.eligible:
-                row.update(status="insufficient data")
-                continue
-            curve = self.curves[key]
-            fit = fit_curve(curve)
-            best = self.assess(key, fit)
-            # A rejected cadence peak may hide a second signal. Try the legacy
-            # non-alias nomination once, with exactly the same evidence tests.
-            if fit.aliases and fit.fap < 1e-10 and best["status"] != "passed":
-                alternate = blind_fit(curve, skip_aliases=True)
-                if not alternate.aliases:
-                    trial = self.assess(key, alternate)
-                    row.update(retry_period=alternate.period, retry_status=trial["status"])
-                    if trial["status"] == "passed":
-                        row.update(retry_status=f"accepted after {fit.period:.8g} d ({best['status']})")
-                        best = trial
-            row.update(best)
+            row.update(self.evaluate(key, fit_curve))
         return list(self.rows.values())
 
 

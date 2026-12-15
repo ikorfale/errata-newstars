@@ -1,0 +1,35 @@
+r_mmag,phase,name,type,vsx_period,curves,passed,recovered,period,fractional_error,stages
+0,0.0,KIC 8816790,E,0.245856,2,False,False,,,unstable phase | ambiguous cadence
+2,0.0,KIC 8816790,E,0.245856,2,False,False,,,ambiguous cadence | below significance
+2,0.25,KIC 8816790,E,0.245856,2,False,False,,,ambiguous cadence | below significance
+2,0.5,KIC 8816790,E,0.245856,2,False,False,,,unstable phase | ambiguous cadence
+2,0.75,KIC 8816790,E,0.245856,2,False,False,,,ambiguous cadence | unstable phase
+10,0.0,KIC 8816790,E,0.245856,2,True,True,0.2458559876025874,5.0425503550499684e-08,passed | passed
+10,0.25,KIC 8816790,E,0.245856,2,True,True,0.245856566328161,2.3034953835487926e-06,passed | passed
+10,0.5,KIC 8816790,E,0.245856,2,True,True,0.24585601275277852,5.18709266650319e-08,passed | passed
+10,0.75,KIC 8816790,E,0.245856,2,True,True,0.24585541815956333,2.366590348246156e-06,passed | passed
+40,0.0,KIC 8816790,E,0.245856,2,True,True,0.24585600104017125,4.230815031647239e-09,passed | passed
+40,0.25,KIC 8816790,E,0.245856,2,True,True,0.24585613995482786,5.692552871305878e-07,passed | passed
+40,0.5,KIC 8816790,E,0.245856,2,True,True,0.24585599825948973,7.079388963937561e-09,passed | passed
+40,0.75,KIC 8816790,E,0.245856,2,True,True,0.24585585617046984,5.850153347308762e-07,passed | passed
+100,0.0,KIC 8816790,E,0.245856,2,True,True,0.245855999181491,3.3292211210067535e-09,passed | passed
+100,0.25,KIC 8816790,E,0.245856,2,True,True,0.2458560555029901,2.2575405966840378e-07,passed | passed
+100,0.5,KIC 8816790,E,0.245856,2,True,True,0.24585599806581127,7.867160922714334e-09,passed | passed
+100,0.75,KIC 8816790,E,0.245856,2,True,True,0.24585594199065167,2.3594847520236328e-07,passed | passed
+0,0.0,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+2,0.0,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+2,0.25,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+2,0.5,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+2,0.75,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+10,0.0,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+10,0.25,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+10,0.5,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+10,0.75,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+40,0.0,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+40,0.25,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+40,0.5,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+40,0.75,KIC J192410.81+445934.9,NL,0.114379,3,False,False,,,ambiguous cadence | unstable phase | below significance
+100,0.0,KIC J192410.81+445934.9,NL,0.114379,3,True,True,0.11437894246429506,5.030268225292289e-07,passed | passed | below significance
+100,0.25,KIC J192410.81+445934.9,NL,0.114379,3,True,True,0.11437899033911453,8.446380428406286e-08,passed | passed | below significance
+100,0.5,KIC J192410.81+445934.9,NL,0.114379,3,True,True,0.11437905127386826,4.482804383254546e-07,passed | passed | below significance
+100,0.75,KIC J192410.81+445934.9,NL,0.114379,3,True,True,0.11437900645833124,5.646430945027703e-08,passed | passed | below significance
