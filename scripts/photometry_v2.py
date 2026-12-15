@@ -17,7 +17,7 @@ from astropy.utils import iers
 import numpy as np
 import requests
 
-from newstars import ztf
+from newstars import cache, ztf
 
 RA, DEC = 149.8367535, 60.0697774
 POS = SkyCoord(RA, DEC, unit="deg")
@@ -78,6 +78,8 @@ def ztf_union(releases):
                              absent_in_newer=len(by_exposure)-before)
     result = ztf.clean(Table(rows=list(by_exposure.values())))
     result.sort(["oid", "hjd"])
+    kept = set(map(int, result["expid"]))
+    reflagged = sorted({int(exp) for c in releases.values() for exp in ztf.clean(c)["expid"]} - kept)
     stats = []
     for c in result.group_by("oid").groups:
         pos = SkyCoord(np.median(c["ra"]), np.median(c["dec"]), unit="deg")
@@ -88,6 +90,9 @@ def ztf_union(releases):
                           median_position_arcsec=sep, clean=len(c),
                           first_mjd=min(c["mjd"]), last_mjd=max(c["mjd"])))
     return result, dict(releases=inventory, distinct_before_quality=len(by_exposure),
+                        clean_in_older_release_but_rejected_now=[
+                            dict(expid=exp, latest_flags=int(by_exposure[exp]["catflags"]))
+                            for exp in reflagged],
                         usable=len(result), curves=stats)
 
 
@@ -97,7 +102,6 @@ def fetch(url, params=None, *, payload=None):
     Unlike successful downloads, failures are only reused when offline. The
     ASAS-SN V2 cone is a read-only POST. Include its payload in the cache key.
     """
-    from newstars import cache
     url = requests.Request("GET", url, params=params).prepare().url
     meta = dict(method="GET" if payload is None else "POST", url=url)
     key = url
@@ -151,7 +155,8 @@ def catalina():
                  passband="unfiltered, approximately calibrated to V",
                  selection="One MasterID within 2 arcsec by median position. Flags=Blend=0, "
                            "positive FWHM and uncertainty, finite times, coordinates and magnitudes.",
-                 time="Archive MJD taken as UTC, geocentric to heliocentric correction",
+                 time="Archive midpoint MJD taken as UTC, geocentric to heliocentric correction",
+                 timing_documentation="http://nunuku.caltech.edu/DataRelease/schema.html",
                  documentation="http://nunuku.caltech.edu/DataRelease/usage_cone.html")
     orphan, extra = fetch(CSS, {**params, "DB": "orphancat"})
     if orphan and "result_web_file" in orphan.read_text():
@@ -161,16 +166,25 @@ def catalina():
     return curve, stats
 
 
-def ztf_curves():
+def api_releases():
+    # The field search applies BAD_CATFLAGS_MASK=32768 at IRSA. That hides
+    # later flag changes, so request every row of the five live collections.
     releases, attempts = {}, {}
     for dr in (24, 23, 22, 21, 20, 19, 18, 25):
         params = dict(POS=f"CIRCLE {RA} {DEC} 0.00055556", BANDNAME="g,r", FORMAT="csv",
-                      BAD_CATFLAGS_MASK="32768", COLLECTION=f"ztf_dr{dr}")
+                      COLLECTION=f"ztf_dr{dr}")
+        if dr not in range(20, 25):
+            params = {**ztf._params(RA, DEC, 2), "COLLECTION": f"ztf_dr{dr}"}
         data, attempts[dr] = fetch(ztf.URL, params)
         if data:
             releases[dr] = Table.read(data, format="ascii.csv")
     if not set(range(20, 25)) <= releases.keys():
         raise RuntimeError(f"Incomplete DR20–24 inventory: {attempts}")
+    return releases, attempts
+
+
+def ztf_curves():
+    releases, attempts = api_releases()
     curve, stats = ztf_union(releases)
     stats.update(queries=attempts, cone_arcsec=2,
                  documentation="https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html",

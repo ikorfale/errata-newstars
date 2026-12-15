@@ -4,39 +4,53 @@
   "ztf": {
     "releases": {
       "24": {
-        "raw": 1008,
+        "raw": 1119,
         "clean": 1005,
-        "absent_in_newer": 1008
+        "absent_in_newer": 1119
       },
       "23": {
-        "raw": 959,
+        "raw": 1057,
         "clean": 957,
-        "absent_in_newer": 2
+        "absent_in_newer": 0
       },
       "22": {
-        "raw": 952,
+        "raw": 1051,
         "clean": 950,
         "absent_in_newer": 0
       },
       "21": {
-        "raw": 930,
+        "raw": 1019,
         "clean": 928,
-        "absent_in_newer": 1
+        "absent_in_newer": 0
       },
       "20": {
-        "raw": 823,
+        "raw": 897,
         "clean": 821,
         "absent_in_newer": 0
       }
     },
-    "distinct_before_quality": 1011,
-    "usable": 1008,
+    "distinct_before_quality": 1119,
+    "clean_in_older_release_but_rejected_now": [
+      {
+        "expid": 253438572,
+        "latest_flags": 32768
+      },
+      {
+        "expid": 253445259,
+        "latest_flags": 32768
+      },
+      {
+        "expid": 257232502,
+        "latest_flags": 32768
+      }
+    ],
+    "usable": 1005,
     "curves": [
       {
         "oid": 817103200000099,
         "band": "zg",
-        "median_position_arcsec": 0.0027059680996076203,
-        "clean": 426,
+        "median_position_arcsec": 0.0,
+        "clean": 423,
         "first_mjd": 58202.2787384,
         "last_mjd": 60822.3092245
       },
@@ -68,28 +82,28 @@
     "queries": {
       "24": {
         "method": "GET",
-        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr24",
-        "sha256": "f4e62b93dddfe1e3316776291de9a8b01bc15366d87d28164eee887f02e7266b"
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&COLLECTION=ztf_dr24",
+        "sha256": "49225459eae00e0ba9e908f90d54ca47a78ca435d4239dfe18e43c7ec0394111"
       },
       "23": {
         "method": "GET",
-        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr23",
-        "sha256": "102b29fc377376a13634209bd4425ed3e854e3b9e3453d3302356bdeb5875300"
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&COLLECTION=ztf_dr23",
+        "sha256": "abfd569565498372aec3655e997f507a5c829852991131daf61a7ad2a9bfbb9a"
       },
       "22": {
         "method": "GET",
-        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr22",
-        "sha256": "6517ab3d55fb9459eeb119cb5a4f751e69ea075df959142e2dc26be444f26f5c"
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&COLLECTION=ztf_dr22",
+        "sha256": "f3d9cdf71b7118272bf199f015c587b5e71d55ba28351d4036a280e92ca6fba1"
       },
       "21": {
         "method": "GET",
-        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr21",
-        "sha256": "1a044804170a05ca52f59c76bd450d6cebea5b4cc346d5fb64a61bd345e659e6"
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&COLLECTION=ztf_dr21",
+        "sha256": "bc22dad9c98d485dfbf3a706e407a30046be7e6103d546fc37d72c5eedff0517"
       },
       "20": {
         "method": "GET",
-        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr20",
-        "sha256": "ccb800384465583146fb01a6aa2aaa423bf5d30445d3d5599ef59ab4eb1656f1"
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&COLLECTION=ztf_dr20",
+        "sha256": "aab73d721848b6f5549fbdd987dce60797d263f7087ee5f7261b45f10e790cd6"
       },
       "19": {
         "method": "GET",
@@ -135,7 +149,8 @@
     },
     "passband": "unfiltered, approximately calibrated to V",
     "selection": "One MasterID within 2 arcsec by median position. Flags=Blend=0, positive FWHM and uncertainty, finite times, coordinates and magnitudes.",
-    "time": "Archive MJD taken as UTC, geocentric to heliocentric correction",
+    "time": "Archive midpoint MJD taken as UTC, geocentric to heliocentric correction",
+    "timing_documentation": "http://nunuku.caltech.edu/DataRelease/schema.html",
     "documentation": "http://nunuku.caltech.edu/DataRelease/usage_cone.html",
     "orphancat": {
       "method": "GET",

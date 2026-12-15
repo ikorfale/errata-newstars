@@ -23,6 +23,7 @@ def test_latest_ztf_record_precedes_cleaning_and_old_epochs_survive():
     assert list(c["release"]) == [20, 24, 24]
     assert c["mag"][1] == pytest.approx(18.7)
     assert info["releases"][20]["absent_in_newer"] == 1
+    assert info["clean_in_older_release_but_rejected_now"] == [dict(expid=3, latest_flags=16)]
     old["hjd"][1] += 1
     with pytest.raises(ValueError, match="Exposure ID"):
         phot.ztf_union({20: old, 24: new})
