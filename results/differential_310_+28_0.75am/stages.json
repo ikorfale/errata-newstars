@@ -1,0 +1,21 @@
+{
+  "caps": [
+    [
+      310.0,
+      28.0,
+      0.75
+    ]
+  ],
+  "tile_arcmin": 0.75,
+  "missed_tiles": [],
+  "objects": 84,
+  "input_curves": 0,
+  "searched": 0,
+  "significant": 0,
+  "outcomes": {},
+  "catalogue": {},
+  "unavailable_vsx_caps": [],
+  "periodic_vsx": 0,
+  "passed_vsx": 0,
+  "recovered_vsx": 0
+}
