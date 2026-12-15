@@ -52,16 +52,21 @@
   "note": "Field 100,+20 r=3' (0.75' tiles, job 1215d). zr mag 19.91, P=0.5929846 d: 62+-7 mmag, 8 of 65 controls reach it, 40 of 65 S/N>4; without 12 bright points 35 mmag. zg too faint to decide (A_g +9+-25)."
  },
  "817103200000099": {
-  "verdict": "Candidate with independent support for variability, daily alias unresolved",
+  "verdict": "Candidate with an existing SCoPe period, independent alias confirmation pending",
   "date": "2026-12-15",
   "ra": 149.8367535,
   "dec": 60.0697774,
   "gaia": "1050195473254229248",
   "ps1": "180081498367614469",
-  "note": "The 0.05150830 d screen peak has a stronger +1 sidereal-day frequency companion beyond 20 cycles/day. The joint ZTF fit prefers 0.04897862 d (70.53 min). g/r semi-amplitudes are 116.5/74.2 mmag, above all 35/99 matched controls. Pan-STARRS DR2 has 59 usable detections over 23 nights. At 70.53 min it gives 86.6 ± 19.2 mmag (night-randomization tail 0.00325), but the 67.23 min alias fits even better (0.00045). Four ZTF-based fits tested. Gaia DR3 has no epoch series. The period and catalogue novelty remain uncertain.",
-  "evidence": "followup/817103200000099.json",
-  "tess": "TESS sectors 74 and 75 do not resolve the aliases. At 70.53 and 67.23 min, 19/36 and 16/36 nearby frequency bins reach the combined aperture amplitude.",
-  "tess_evidence": "followup/817103200000099_tess.json"
+  "note": "The three daily aliases remain unresolved. Joint ZTF g and r prefer 70.53 min, also reported by SCoPe from the same survey. Pan-STARRS DR2 favors 67.23 min. Catalina and PTF cannot choose, and Gaia DR3 has no epoch series. A δ Scuti or SX Phe pulsator is plausible. No claim of a new period or secure classification.",
+  "evidence": "followup/817103200000099_v2.json",
+  "tess": "No clear aperture peak in five sectors. At 70.53 min, 15 of 36 nearby frequency offsets reach the stacked power. Two much brighter stars lie about two TESS pixels away.",
+  "tess_evidence": "followup/817103200000099_v2.json",
+  "catalogue": "followup/novelty_v2.md",
+  "scope": "followup/scope_v2.json",
+  "report": "followup/817103200000099_v2.md",
+  "previous_evidence": "followup/817103200000099.json",
+  "previous_tess_evidence": "followup/817103200000099_tess.json"
  },
  "564212100019929": {
   "verdict": "Candidate with evolving phase, periodicity unconfirmed",
