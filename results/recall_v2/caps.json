@@ -1,0 +1,101 @@
+{
+  "100": {
+    "curves": 625,
+    "searched": 622,
+    "missed_tiles": 0,
+    "before": {
+      "passed_oids": [
+        "1609201200015724",
+        "564112100015307",
+        "564112100015451",
+        "564212100019929",
+        "564212100020586"
+      ],
+      "periodic_vsx": 1,
+      "recovered": [],
+      "candidates": [
+        "564212100019929"
+      ],
+      "unavailable": 0,
+      "refuted_candidates": 0
+    },
+    "after": {
+      "passed_oids": [
+        "1609201200015724",
+        "564112100015307",
+        "564112100015451",
+        "564212100019929",
+        "564212100020586"
+      ],
+      "periodic_vsx": 1,
+      "recovered": [],
+      "candidates": [
+        "564212100019929"
+      ],
+      "unavailable": 0,
+      "refuted_candidates": 0
+    }
+  },
+  "150": {
+    "curves": 904,
+    "searched": 899,
+    "missed_tiles": 0,
+    "before": {
+      "passed_oids": [
+        "817103200000099"
+      ],
+      "periodic_vsx": 0,
+      "recovered": [],
+      "candidates": [
+        "817103200000099"
+      ],
+      "unavailable": 0,
+      "refuted_candidates": 0
+    },
+    "after": {
+      "passed_oids": [
+        "817103200000099"
+      ],
+      "periodic_vsx": 0,
+      "recovered": [],
+      "candidates": [
+        "817103200000099"
+      ],
+      "unavailable": 0,
+      "refuted_candidates": 0
+    }
+  },
+  "291": {
+    "curves": 355,
+    "searched": 347,
+    "missed_tiles": 7,
+    "before": {
+      "passed_oids": [
+        "1766212400001991",
+        "766103200024632",
+        "766203200023244"
+      ],
+      "periodic_vsx": 3,
+      "recovered": [
+        "ZTF J192408.04+445929.6"
+      ],
+      "candidates": [],
+      "unavailable": 0,
+      "refuted_candidates": 0
+    },
+    "after": {
+      "passed_oids": [
+        "1766212400001991",
+        "766103200024632",
+        "766203200023244"
+      ],
+      "periodic_vsx": 3,
+      "recovered": [
+        "ZTF J192408.04+445929.6"
+      ],
+      "candidates": [],
+      "unavailable": 0,
+      "refuted_candidates": 0
+    }
+  }
+}

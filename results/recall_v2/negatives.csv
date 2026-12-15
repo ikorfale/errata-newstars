@@ -1,0 +1,11 @@
+cap,oid,band,verdict,before,after,nearby_curves,accepted_before,accepted_after
+100,564212100019424,zr,Not distinct from matched field stars,below significance,below significance,2,0,0
+100,564212100021446,zr,zr-only: not seen in zg at the same phase,no replication,no replication,3,0,0
+100,564212100019430,zr,Not distinct from matched field stars,below significance,below significance,1,0,0
+100,564212100030690,zr,zr-only: not seen in zg at the same phase,below significance,below significance,3,0,0
+150,817103200000562,zg,Not distinct from matched field stars,common in controls,common in controls,2,0,0
+150,817103200017258,zg,Not periodic: signal carried by 5 bright points,below significance,below significance,2,0,0
+291,766203200022402,zr,Not distinct from matched field stars,below significance,below significance,2,0,0
+291,766203200022880,zr,Refuted by Kepler photometry,unstable phase,unstable phase,2,0,0
+291,766203200022795,zr,Not distinct from matched field stars,below significance,below significance,2,0,0
+291,766203200023850,zr,Refuted by Kepler photometry,unstable phase,unstable phase,2,0,0
