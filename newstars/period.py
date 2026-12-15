@@ -81,7 +81,7 @@ def folded_scatter(t, y, period):
     return np.mean(np.abs(np.diff(y[order], append=y[order[0]])))
 
 
-def search(t, mag, err, skip_aliases=False, max_peaks=40):
+def search(t, mag, err, skip_aliases=False, max_peaks=40, *, fast_grid=False):
     """Best Lomb-Scargle peak; with skip_aliases, the best peak that is not an alias.
 
     Moonlight and the nightly cadence put strong peaks into faint curves. Dropping
@@ -89,26 +89,43 @@ def search(t, mag, err, skip_aliases=False, max_peaks=40):
     skip_aliases the search walks down the local maxima (strongest first) and
     keeps the first one whose period (after the doubling check) is not an alias.
     The periods it passed over are listed in `skipped`.
+
+    For a large field, fast_grid uses a coarse Press-Rybicki scan and re-ranks
+    the leading peaks by exact local fits. The legacy grid remains the default.
     """
     t = np.asarray(t, dtype=float)
     t = t - t.min()
     y = np.asarray(mag, dtype=float)
     ls = LombScargle(t, y, np.asarray(err, dtype=float))
+    options = {}
+    if fast_grid:
+        # Astropy <8 only implements fasper and lacks the algorithm keyword.
+        from astropy import version
+        options["trig_sum_kwds"] = {"oversampling": 3, "Mfft": 12}
+        if version.major >= 8:
+            options["algorithm"] = "fasper"
     freq, powers = ls.autopower(minimum_frequency=.01, maximum_frequency=20.,
-                               samples_per_peak=8, method="fast")
+                               samples_per_peak=3 if fast_grid else 8, method="fast",
+                               method_kwds=options)
     step = freq[1] - freq[0]
     powers = np.nan_to_num(powers, nan=-1.)
     interior = np.r_[False, (powers[1:-1] >= powers[:-2]) & (powers[1:-1] >= powers[2:]), False]
     candidates = np.flatnonzero(interior)
-    candidates = candidates[np.argsort(-powers[candidates])][:max_peaks if skip_aliases else 1]
+    limit = max_peaks if skip_aliases else (5 if fast_grid else 1)
+    candidates = candidates[np.argsort(-powers[candidates])][:limit]
     if not len(candidates):
         candidates = [int(np.argmax(powers))]
-    skipped = []
-    for index in candidates:
+    def refine(index):
         lo, hi = max(.01, freq[index]-step), min(20., freq[index]+step)
         peak = minimize_scalar(lambda f: -ls.power(f), bounds=(lo, hi),
                                method="bounded", options={"xatol": step/10000}).x
-        power = float(ls.power(peak))
+        return float(ls.power(peak)), peak
+
+    peaks = (refine(i) for i in candidates)
+    if fast_grid:
+        peaks = sorted(peaks, reverse=True)
+    skipped = []
+    for power, peak in peaks:
         p = 1 / peak
         doubled = bool(2*p <= 100 and folded_scatter(t, y, 2*p) < .94*folded_scatter(t, y, p))
         period = 2*p if doubled else p

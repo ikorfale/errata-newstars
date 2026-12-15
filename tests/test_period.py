@@ -108,3 +108,13 @@ def test_annual_combination():
     assert alias_flags(.33304)  # its 3 f_sid twin is flagged too
     assert "annual-combination" not in alias_flags(.4827420)  # RRab recovered from VSX
     assert "annual-combination" not in alias_flags(.2778958)  # EW
+
+
+def test_fast_grid_refines_daily_competitors():
+    rng = np.random.default_rng(104)
+    t = np.arange(0, 900, 2) + rng.uniform(0, .19, 450)
+    p = .0642971
+    y = .05*np.sin(2*np.pi*t/p) + rng.normal(0, .012, len(t))
+    r = search(t, y, np.full(len(y), .012), fast_grid=True)
+    assert abs(r.ls_period / p - 1) < 1e-5
+    assert r.fap < 1e-20 and r.power > .8
