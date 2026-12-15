@@ -1,0 +1,39 @@
+{
+  "100": {
+    "sampled": 26,
+    "archived 1% recoveries": 14,
+    "stars with at least one qualifying curve by stage": {
+      "curves": 24,
+      "significant": 17,
+      "non_alias": 17,
+      "matches": 12,
+      "matches_without_twin": 11
+    },
+    "outcomes at 0.1%": {
+      "recovered": 12,
+      "no curve": 2,
+      "not significant": 7,
+      "other period": 4,
+      "other period with daily twin": 1
+    }
+  },
+  "291": {
+    "sampled": 40,
+    "archived 1% recoveries": 12,
+    "stars with at least one qualifying curve by stage": {
+      "curves": 38,
+      "significant": 26,
+      "non_alias": 25,
+      "matches": 7,
+      "matches_without_twin": 5
+    },
+    "outcomes at 0.1%": {
+      "other period with daily twin": 13,
+      "not significant": 12,
+      "recovered": 7,
+      "no curve": 2,
+      "other period": 5,
+      "alias": 1
+    }
+  }
+}
