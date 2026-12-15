@@ -79,3 +79,9 @@ def test_saved_epochs_and_availability_consistent():
         assert np.all(c["magerr"] > 0)
     assert report["asas_sn_sky_patrol_v2"]["status"] == "unknown"
     assert report["asas_sn_osu_photometry_database"]["rows"] == 0
+    archive = json.loads((base/"photometry_v2_archive.json").read_text())
+    assert {f["release"] for f in archive["files"]} == set(range(1, 20))
+    curves = [c for f in archive["files"] for c in f["curves"]]
+    assert len(curves) == 69 and sum(c["clean"] for c in curves) == 9371
+    assert all(c["matched"] == c["clean"] for c in curves)
+    assert archive["additional_clean_epochs"] == 0

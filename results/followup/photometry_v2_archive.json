@@ -1,0 +1,1334 @@
+{
+  "ra_deg": 149.8367535,
+  "dec_deg": 60.0697774,
+  "master_radius_arcsec": 1.5,
+  "fields": {
+    "817": "c03_q2",
+    "1821": "c11_q1"
+  },
+  "api_reference": "DR24 before flag cuts (photometry_v2.json)",
+  "comparison": "One-to-one, same field and band, flags=0 with finite measurements and positive errors. HMJD within 0.000006 d, allowing the measured half-exposure offset in DR1 and half a float32 step in DR5\u20137. Magnitude tolerance 0.05 in DR1, 0.00051 in DR2\u20134, 0.00001 otherwise.",
+  "additional_clean_epochs": 0,
+  "earlier_clean_now_flagged": [
+    48919740,
+    49019729,
+    49122018,
+    49520462,
+    50117631,
+    67244888,
+    67651200,
+    69646700,
+    70150710,
+    71048736,
+    71048836,
+    71153928,
+    73744983,
+    73745077,
+    75742770,
+    75939148,
+    78636549,
+    78724137,
+    81318273,
+    84423388,
+    105255591,
+    112026159,
+    112036934,
+    113921777,
+    113921868,
+    114536297,
+    150436019,
+    152625035,
+    153631002,
+    155434328,
+    176845171,
+    177247229
+  ],
+  "files": [
+    {
+      "release": 1,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr1/field000817_ra144.47782to162.19217_dec58.23411to65.89509.tar.gz",
+      "bytes_read": 85458944,
+      "archive_bytes": 97828104,
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 16,
+          "clean": 16,
+          "matched": 16,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4249379737302661,
+          "max_abs_magnitude_change": 0.006097400000001585
+        },
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 19,
+          "clean": 18,
+          "matched": 18,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 0.3814434399828315,
+          "max_abs_magnitude_change": 0.026684400000000608
+        }
+      ]
+    },
+    {
+      "release": 2,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr2/field000817_ra144.47316to162.19217_dec58.23411to65.89722.tar.gz",
+      "bytes_read": 221511680,
+      "archive_bytes": 304613485,
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 52,
+          "clean": 49,
+          "matched": 49,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4291209625080228,
+          "max_abs_magnitude_change": 0.0004983000000002846
+        },
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 55,
+          "clean": 52,
+          "matched": 52,
+          "now_flagged": 9,
+          "max_abs_time_residual_seconds": 0.4267824115231633,
+          "max_abs_magnitude_change": 0.00048149999999935744
+        }
+      ]
+    },
+    {
+      "release": 3,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr3/field000817_ra144.47316to162.19217_dec58.23411to65.89738.tar.gz",
+      "bytes_read": 299368448,
+      "archive_bytes": 457982311,
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 81,
+          "clean": 78,
+          "matched": 78,
+          "now_flagged": 13,
+          "max_abs_time_residual_seconds": 0.4267824115231633,
+          "max_abs_magnitude_change": 0.00048149999999935744
+        },
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 83,
+          "clean": 80,
+          "matched": 80,
+          "now_flagged": 2,
+          "max_abs_time_residual_seconds": 0.4291209625080228,
+          "max_abs_magnitude_change": 0.0004983000000002846
+        }
+      ]
+    },
+    {
+      "release": 3,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr3/field001821_ra142.96903to158.53130_dec54.6479to62.27831.tar.gz",
+      "bytes_read": 27637301,
+      "archive_bytes": 27637301,
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 7,
+          "clean": 7,
+          "matched": 7,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.3683092072606087,
+          "max_abs_magnitude_change": 0.00047939999999968563
+        }
+      ]
+    },
+    {
+      "release": 4,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr4/field000817_ra144.47316to162.19217_dec58.23229to65.89738.tar.gz",
+      "bytes_read": 694419456,
+      "archive_bytes": 816880734,
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 159,
+          "clean": 152,
+          "matched": 152,
+          "now_flagged": 21,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 0.0004913000000001944
+        },
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 155,
+          "clean": 147,
+          "matched": 147,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 0.4291209625080228,
+          "max_abs_magnitude_change": 0.0004983000000002846
+        }
+      ]
+    },
+    {
+      "release": 4,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr4/field001821_ra142.96903to158.53130_dec54.6479to62.27831.tar.gz",
+      "bytes_read": 33237338,
+      "archive_bytes": 33237338,
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 7,
+          "clean": 7,
+          "matched": 7,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.3683092072606087,
+          "max_abs_magnitude_change": 0.00047939999999968563
+        }
+      ]
+    },
+    {
+      "release": 5,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr5/0/field0817/ztf_000817_zg_c03_q2_dr5.parquet",
+      "archive_bytes": 6684516,
+      "sha256": "0bdc06e28ca6b8b53a39e570ff332f62187734af02367a5c9a98ff820f0842f3",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 179,
+          "clean": 171,
+          "matched": 171,
+          "now_flagged": 21,
+          "max_abs_time_residual_seconds": 168.23054999113083,
+          "max_abs_magnitude_change": 4.948730492060349e-08
+        }
+      ]
+    },
+    {
+      "release": 5,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr5/0/field0817/ztf_000817_zr_c03_q2_dr5.parquet",
+      "archive_bytes": 11572150,
+      "sha256": "e2f610c77065e00d9835da1e6542c45324cc3a134765c75c6901a41075af6284",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 178,
+          "clean": 169,
+          "matched": 169,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 167.66495257616043,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 5,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr5/1/field1821/ztf_001821_zg_c11_q1_dr5.parquet",
+      "status": "absent from directory",
+      "listing": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr5/1/field1821/",
+      "curves": []
+    },
+    {
+      "release": 5,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr5/1/field1821/ztf_001821_zr_c11_q1_dr5.parquet",
+      "archive_bytes": 1043527,
+      "sha256": "6406007e9f2a42e4930ac3e4580d8d4da45def6795f740b0e6fb251558d34c95",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 7,
+          "clean": 7,
+          "matched": 7,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 154.49632555246353,
+          "max_abs_magnitude_change": 4.7265626079706635e-08
+        }
+      ]
+    },
+    {
+      "release": 6,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr6/0/field0817/ztf_000817_zg_c03_q2_dr6.parquet",
+      "archive_bytes": 7279852,
+      "sha256": "e13f934ce0a40b0bcb8d2c9ddf18fcfbe340cb334fc995bd3f9792bf9dcc70ca",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 201,
+          "clean": 193,
+          "matched": 193,
+          "now_flagged": 25,
+          "max_abs_time_residual_seconds": 168.23054999113083,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 6,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr6/0/field0817/ztf_000817_zr_c03_q2_dr6.parquet",
+      "archive_bytes": 12632193,
+      "sha256": "aca7c7b456f5cc60750c47a0a14a24c51451d7f3ab9204379f1f816af68fd51d",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 197,
+          "clean": 188,
+          "matched": 188,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 167.66495257616043,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 6,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr6/1/field1821/ztf_001821_zg_c11_q1_dr6.parquet",
+      "archive_bytes": 477473,
+      "sha256": "de8f752a92f1b647c2be8bf1d2de77596f6bba9850edef41e21caaaed3998ec6",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 8,
+          "clean": 8,
+          "matched": 8,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 164.69699442386627,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 6,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr6/1/field1821/ztf_001821_zr_c11_q1_dr6.parquet",
+      "archive_bytes": 1615806,
+      "sha256": "526bd273c348c1e7a89c88bff603953a0c6ac32f3a3d00160d8a7c7e535f6d0a",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 13,
+          "clean": 13,
+          "matched": 13,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 154.49632555246353,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 7,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr7/0/field0817/ztf_000817_zg_c03_q2_dr7.parquet",
+      "archive_bytes": 8420929,
+      "sha256": "47ff8e064545f86605e7634413888398de175f34ac235fbac8197785a5c9b65c",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 244,
+          "clean": 236,
+          "matched": 236,
+          "now_flagged": 27,
+          "max_abs_time_residual_seconds": 168.23054999113083,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 7,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr7/0/field0817/ztf_000817_zr_c03_q2_dr7.parquet",
+      "archive_bytes": 14734230,
+      "sha256": "7034306bfb61c0e9e54291f6dc42404b72e03ff0a33ea21456f386a14ef3aea3",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 233,
+          "clean": 224,
+          "matched": 224,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 168.5337468981743,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 7,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr7/1/field1821/ztf_001821_zg_c11_q1_dr7.parquet",
+      "archive_bytes": 477473,
+      "sha256": "de8f752a92f1b647c2be8bf1d2de77596f6bba9850edef41e21caaaed3998ec6",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 8,
+          "clean": 8,
+          "matched": 8,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 164.69699442386627,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 7,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr7/1/field1821/ztf_001821_zr_c11_q1_dr7.parquet",
+      "archive_bytes": 2252342,
+      "sha256": "5762798bdb913804f74ca4d237da91ad1218088360c1877067768422252b53e7",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 18,
+          "clean": 18,
+          "matched": 18,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 154.49632555246353,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 8,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr8/0/field000817/ztf_000817_zg_c03_q2_dr8.parquet",
+      "archive_bytes": 13654577,
+      "sha256": "ce9a16b551321c37d49418ba68bb45f30e0dd5e299d2136ad860ff0465cbdf06",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 256,
+          "clean": 248,
+          "matched": 248,
+          "now_flagged": 27,
+          "max_abs_time_residual_seconds": 0.0,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 8,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr8/0/field000817/ztf_000817_zr_c03_q2_dr8.parquet",
+      "archive_bytes": 24318334,
+      "sha256": "8232b4462bf6660589cc8404ebe402983e5939813c208a92d06337e87b07a4a0",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 252,
+          "clean": 243,
+          "matched": 243,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 0.0,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 8,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr8/1/field001821/ztf_001821_zg_c11_q1_dr8.parquet",
+      "archive_bytes": 663004,
+      "sha256": "d0c69adef55efc793320dcdbbdbd42162fc9c2d65fedff0eb913195f514fb1a8",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 8,
+          "clean": 8,
+          "matched": 8,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.0,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 8,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr8/1/field001821/ztf_001821_zr_c11_q1_dr8.parquet",
+      "archive_bytes": 3599121,
+      "sha256": "0e3e35f34a426a737639c99bdebefce22fe968a191a57a82ba124005399a47b9",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.0,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 9,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr9/0/field000817/ztf_000817_zg_c03_q2_dr9.parquet",
+      "archive_bytes": 10170831,
+      "sha256": "95ae4118163c154b0a3d40c9559b30f90b46f40ce486ed1515153fcd308be8ec",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 275,
+          "clean": 267,
+          "matched": 267,
+          "now_flagged": 28,
+          "max_abs_time_residual_seconds": 0.43132121209055185,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 9,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr9/0/field000817/ztf_000817_zr_c03_q2_dr9.parquet",
+      "archive_bytes": 17850678,
+      "sha256": "689afc068ed00b63f8317bee653d5a2c8ab0b8815cad348304bab0f73fcf62ef",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 264,
+          "clean": 255,
+          "matched": 255,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 9,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr9/1/field001821/ztf_001821_zg_c11_q1_dr9.parquet",
+      "archive_bytes": 487097,
+      "sha256": "bfe7d94926f67d213d6e85f1afe88a030908f96b791b0e3bbb779e4e5d2a9f9a",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 8,
+          "clean": 8,
+          "matched": 8,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 9,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr9/1/field001821/ztf_001821_zr_c11_q1_dr9.parquet",
+      "archive_bytes": 2551175,
+      "sha256": "126a1f60b95285a57fb7114fdc5b0d0bd1759161693c468eab9c8bb2902a45fc",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 10,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr10/0/field000817/ztf_000817_zg_c03_q2_dr10.parquet",
+      "archive_bytes": 10263663,
+      "sha256": "e308f40bc4ac371715fbff32cb0ac3f4775d0bcbf755f16c21fb7d29ec284868",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 280,
+          "clean": 272,
+          "matched": 272,
+          "now_flagged": 29,
+          "max_abs_time_residual_seconds": 0.43132121209055185,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 10,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr10/0/field000817/ztf_000817_zr_c03_q2_dr10.parquet",
+      "archive_bytes": 18605296,
+      "sha256": "b63570092ffa25382b8bf40a0e0e883f03657aaf9525282f18e733b137ab161e",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 271,
+          "clean": 262,
+          "matched": 262,
+          "now_flagged": 3,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 10,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr10/1/field001821/ztf_001821_zg_c11_q1_dr10.parquet",
+      "archive_bytes": 487089,
+      "sha256": "69fdd3b747c4bb10ad3af5b6e7952170af6f403622cb9c59e2e730d42a63cb60",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 8,
+          "clean": 8,
+          "matched": 8,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 10,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr10/1/field001821/ztf_001821_zr_c11_q1_dr10.parquet",
+      "archive_bytes": 2551175,
+      "sha256": "126a1f60b95285a57fb7114fdc5b0d0bd1759161693c468eab9c8bb2902a45fc",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 11,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr11/0/field000817/ztf_000817_zg_c03_q2_dr11.parquet",
+      "archive_bytes": 10449181,
+      "sha256": "cc73b7bdb37212b7bb9db1c91e7cfbdf943ccdaa11dac2516955eb413f22abbd",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 284,
+          "clean": 248,
+          "matched": 248,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 11,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr11/0/field000817/ztf_000817_zr_c03_q2_dr11.parquet",
+      "archive_bytes": 18803456,
+      "sha256": "a6c9d4398477c86208f61d02b8c5cae5c38673e37428eea1670421038e58af5c",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 276,
+          "clean": 266,
+          "matched": 266,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 11,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr11/1/field001821/ztf_001821_zg_c11_q1_dr11.parquet",
+      "archive_bytes": 487211,
+      "sha256": "2ffc6d45eb1d5abbd45ca84d8d20ed41ad6a2a6dc9c9724902aeb59152594583",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 8,
+          "clean": 8,
+          "matched": 8,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 11,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr11/1/field001821/ztf_001821_zr_c11_q1_dr11.parquet",
+      "archive_bytes": 2549550,
+      "sha256": "933fd7bc875d05628a240dd4055ef979fb964fa54df7f783c9a117c5bc1f3d58",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 12,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr12/0/field000817/ztf_000817_zg_c03_q2_dr12.parquet",
+      "archive_bytes": 10702162,
+      "sha256": "3ae90c3ae8c75fd0292ae72bc7c9abe318043c13471d1dc1d4e7a71ebc073a89",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 291,
+          "clean": 254,
+          "matched": 254,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 12,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr12/0/field000817/ztf_000817_zr_c03_q2_dr12.parquet",
+      "archive_bytes": 19402844,
+      "sha256": "fa5ed83d51ac39c71be912ade314c2776bcbd812a24ab7ed8f309a167b489ad6",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 288,
+          "clean": 278,
+          "matched": 278,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 12,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr12/1/field001821/ztf_001821_zg_c11_q1_dr12.parquet",
+      "archive_bytes": 559526,
+      "sha256": "1a95e0ac1c650d7e45367b79e154cc44ff822bd396a33fcf0e1cdc3115dd7333",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 10,
+          "clean": 10,
+          "matched": 10,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 12,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr12/1/field001821/ztf_001821_zr_c11_q1_dr12.parquet",
+      "archive_bytes": 2549550,
+      "sha256": "933fd7bc875d05628a240dd4055ef979fb964fa54df7f783c9a117c5bc1f3d58",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 13,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr13/0/field000817/ztf_000817_zg_c03_q2_dr13.parquet",
+      "archive_bytes": 11312315,
+      "sha256": "5f1810edb8aaa31bbddbb9e3c00f305cb9268245c0dc1f44ca2c91d06ef52401",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 311,
+          "clean": 270,
+          "matched": 270,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 13,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr13/0/field000817/ztf_000817_zr_c03_q2_dr13.parquet",
+      "archive_bytes": 20869580,
+      "sha256": "fa27561711e1c5361bda6bbb5db30d2c7555f660a6683b5f489d29546f3176f8",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 319,
+          "clean": 309,
+          "matched": 309,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 13,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr13/1/field001821/ztf_001821_zg_c11_q1_dr13.parquet",
+      "archive_bytes": 696148,
+      "sha256": "ef8312111e0afd2ce0c0d7f260af6fb5b88906122376441ae0001429ff302e1e",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 13,
+          "clean": 13,
+          "matched": 13,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 3.869628883990117e-08
+        }
+      ]
+    },
+    {
+      "release": 13,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr13/1/field001821/ztf_001821_zr_c11_q1_dr13.parquet",
+      "archive_bytes": 2549550,
+      "sha256": "933fd7bc875d05628a240dd4055ef979fb964fa54df7f783c9a117c5bc1f3d58",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 14,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr14/0/field000817/ztf_000817_zg_c03_q2_dr14.parquet",
+      "archive_bytes": 11802151,
+      "sha256": "a7372beb13e4db7e2a50d7efe9dd4a1bbc909838125eccf36c14a318dd05008a",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 331,
+          "clean": 288,
+          "matched": 288,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 14,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr14/0/field000817/ztf_000817_zr_c03_q2_dr14.parquet",
+      "archive_bytes": 21832164,
+      "sha256": "87d25f358f0ba0e5e5b402468afcbae9e5afa9b9e5a10d5ef055b2bfc57bc389",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 338,
+          "clean": 328,
+          "matched": 328,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 14,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr14/1/field001821/ztf_001821_zg_c11_q1_dr14.parquet",
+      "archive_bytes": 732796,
+      "sha256": "3b2ed6a4419c0b20927fbd9e30001ad3b870cd891ebe90c5dae8aad2473ff28f",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 14,
+          "clean": 14,
+          "matched": 14,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 4.750976501100013e-08
+        }
+      ]
+    },
+    {
+      "release": 14,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr14/1/field001821/ztf_001821_zr_c11_q1_dr14.parquet",
+      "archive_bytes": 2549550,
+      "sha256": "933fd7bc875d05628a240dd4055ef979fb964fa54df7f783c9a117c5bc1f3d58",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 15,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr15/0/field000817/ztf_000817_zg_c03_q2_dr15.parquet",
+      "archive_bytes": 12109660,
+      "sha256": "c725b24d067fffd8b91082ba52483b3cb8ad5c4dd5124bf214c0943b143eb8a9",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 341,
+          "clean": 296,
+          "matched": 296,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 15,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr15/0/field000817/ztf_000817_zr_c03_q2_dr15.parquet",
+      "archive_bytes": 22523361,
+      "sha256": "1783878a103e796c38eda9b01eb6852a8baa879f8be6108b3037ebed5ef85382",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 350,
+          "clean": 339,
+          "matched": 339,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 15,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr15/1/field001821/ztf_001821_zg_c11_q1_dr15.parquet",
+      "archive_bytes": 732796,
+      "sha256": "3b2ed6a4419c0b20927fbd9e30001ad3b870cd891ebe90c5dae8aad2473ff28f",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 14,
+          "clean": 14,
+          "matched": 14,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 4.750976501100013e-08
+        }
+      ]
+    },
+    {
+      "release": 15,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr15/1/field001821/ztf_001821_zr_c11_q1_dr15.parquet",
+      "archive_bytes": 2549550,
+      "sha256": "933fd7bc875d05628a240dd4055ef979fb964fa54df7f783c9a117c5bc1f3d58",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 16,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr16/0/field000817/ztf_000817_zg_c03_q2_dr16.parquet",
+      "archive_bytes": 12275469,
+      "sha256": "4be77951a328652f81bd48a966c17b8fae306f726c787bc8e86fc590ab607f80",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 345,
+          "clean": 298,
+          "matched": 298,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 16,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr16/0/field000817/ztf_000817_zr_c03_q2_dr16.parquet",
+      "archive_bytes": 23567856,
+      "sha256": "58dadc4766e535f6729fa1bc7780c96c28439e17087df14ba1552a61733724a2",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 370,
+          "clean": 358,
+          "matched": 358,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 16,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr16/1/field001821/ztf_001821_zg_c11_q1_dr16.parquet",
+      "archive_bytes": 732812,
+      "sha256": "31cd1dee40d36ca1efe62be689fe767c9f14fc366ebe76d3ba1c9062c6c0a854",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 14,
+          "clean": 14,
+          "matched": 14,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 4.750976501100013e-08
+        }
+      ]
+    },
+    {
+      "release": 16,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr16/1/field001821/ztf_001821_zr_c11_q1_dr16.parquet",
+      "archive_bytes": 2549210,
+      "sha256": "2afd8c790a4e5b6af27786f7b2a6dd5f10809050ec2b65663cc633f325d97cad",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 17,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr17/0/field000817/ztf_000817_zg_c03_q2_dr17.parquet",
+      "archive_bytes": 12438036,
+      "sha256": "7edf9826c65ffce42cac36b26ad94045a01499d3a5e8f5a1f91a0e1fc80b4647",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 350,
+          "clean": 301,
+          "matched": 301,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 17,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr17/0/field000817/ztf_000817_zr_c03_q2_dr17.parquet",
+      "archive_bytes": 23859295,
+      "sha256": "e43ca548fda2b2d271221ca5e9b74d30bce66ef9992dcf9da4c4625d455769a8",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 374,
+          "clean": 362,
+          "matched": 362,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 17,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr17/1/field001821/ztf_001821_zg_c11_q1_dr17.parquet",
+      "archive_bytes": 732820,
+      "sha256": "34f4c88600a5baa980fab4914ef8a8813544e8238ab5ca082c1addac958d2cc2",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 14,
+          "clean": 14,
+          "matched": 14,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 4.750976501100013e-08
+        }
+      ]
+    },
+    {
+      "release": 17,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr17/1/field001821/ztf_001821_zr_c11_q1_dr17.parquet",
+      "archive_bytes": 2549234,
+      "sha256": "749b01f0be631788cae975721c823c1c805378cda0ca094aea60f81d1bc36ce8",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 18,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr18/0/field000817/ztf_000817_zg_c03_q2_dr18.parquet",
+      "archive_bytes": 12805653,
+      "sha256": "2d5d2ab53ef912a5d99c79c7d16c56603f26b1f7ac1d23e126c230b095005798",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 362,
+          "clean": 311,
+          "matched": 311,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293152131140232,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 18,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr18/0/field000817/ztf_000817_zr_c03_q2_dr18.parquet",
+      "archive_bytes": 24574469,
+      "sha256": "8cc91a19dc8a1ef5cdb6ed5f8958d908cb5a7f7b333a907c225d3b8db85b429f",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 390,
+          "clean": 378,
+          "matched": 378,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 18,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr18/1/field001821/ztf_001821_zg_c11_q1_dr18.parquet",
+      "archive_bytes": 755534,
+      "sha256": "71674e2f0148cf06e5bd704b21fafff152a10b75aa8efe034ef57d305c334548",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 14,
+          "clean": 14,
+          "matched": 14,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 4.750976501100013e-08
+        }
+      ]
+    },
+    {
+      "release": 18,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr18/1/field001821/ztf_001821_zr_c11_q1_dr18.parquet",
+      "archive_bytes": 2549234,
+      "sha256": "749b01f0be631788cae975721c823c1c805378cda0ca094aea60f81d1bc36ce8",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    },
+    {
+      "release": 19,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr19/0/field000817/ztf_000817_zg_c03_q2_dr19.parquet",
+      "archive_bytes": 13289279,
+      "sha256": "ab95f2230d6c05432aa2b777f0d1ea03a1c7c15f549aa9c3440d3fea03d25d86",
+      "curves": [
+        {
+          "oid": 817103200000099,
+          "field": 817,
+          "band": "zg",
+          "raw": 377,
+          "clean": 326,
+          "matched": 326,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4304543137550354,
+          "max_abs_magnitude_change": 4.97558581002977e-08
+        }
+      ]
+    },
+    {
+      "release": 19,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr19/0/field000817/ztf_000817_zr_c03_q2_dr19.parquet",
+      "archive_bytes": 25548545,
+      "sha256": "6583884313d9f7204378e6352eb1ddfaf281e1420aad44721f246a34b7b32f5a",
+      "curves": [
+        {
+          "oid": 817203200006195,
+          "field": 817,
+          "band": "zr",
+          "raw": 406,
+          "clean": 393,
+          "matched": 393,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4293259000405669,
+          "max_abs_magnitude_change": 4.9975586335904154e-08
+        }
+      ]
+    },
+    {
+      "release": 19,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr19/1/field001821/ztf_001821_zg_c11_q1_dr19.parquet",
+      "archive_bytes": 776465,
+      "sha256": "1fa5b20b61f1231fb8cbc61c9fc3b867837bf058f32a6bc00d91d10c6dd59b36",
+      "curves": [
+        {
+          "oid": 1821111100001597,
+          "field": 1821,
+          "band": "zg",
+          "raw": 15,
+          "clean": 15,
+          "matched": 15,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.4260896472260356,
+          "max_abs_magnitude_change": 4.750976501100013e-08
+        }
+      ]
+    },
+    {
+      "release": 19,
+      "url": "https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr19/1/field001821/ztf_001821_zr_c11_q1_dr19.parquet",
+      "archive_bytes": 2549234,
+      "sha256": "749b01f0be631788cae975721c823c1c805378cda0ca094aea60f81d1bc36ce8",
+      "curves": [
+        {
+          "oid": 1821211100002639,
+          "field": 1821,
+          "band": "zr",
+          "raw": 20,
+          "clean": 20,
+          "matched": 20,
+          "now_flagged": 0,
+          "max_abs_time_residual_seconds": 0.42897071689367294,
+          "max_abs_magnitude_change": 4.9902343590702e-08
+        }
+      ]
+    }
+  ]
+}
