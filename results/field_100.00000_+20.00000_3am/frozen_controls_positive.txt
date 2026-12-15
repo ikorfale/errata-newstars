@@ -1,0 +1,8 @@
+curves read from cache: 625
+
+564212100020586 zr P=0.7804503 d f=1.281312 c/d, mag 15.65, matched controls 34
+  frozen f=1.281312  cand A=18.05+-0.87 mmag (S/N 20.6); controls median A=2.89 mmag, 90th pct 5.27, S/N>4 in 4 of 34; controls with A >= cand: 1 of 34
+  twin-  f=0.278574  cand A=13.91+-0.97 mmag (S/N 14.3); controls median A=2.57 mmag, 90th pct 5.54, S/N>4 in 7 of 34; controls with A >= cand: 1 of 34
+  twin+  f=2.284050  cand A=15.18+-0.92 mmag (S/N 16.6); controls median A=2.50 mmag, 90th pct 6.20, S/N>4 in 3 of 34; controls with A >= cand: 1 of 34
+  clip   16 bright points (>3 MAD) on 14 nights removed: cand A=16.43+-0.78 mmag (S/N 21.0) at the frozen f
+564212100015307:zr:18.075831007875838 not in cached curves

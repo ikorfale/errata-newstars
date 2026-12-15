@@ -1,0 +1,15 @@
+
+564212100021446 zr P=0.9171696859036368 f=1.090311 mag 16.97: A=8.96+-0.90 mmag S/N 9.9; zr controls 48: S/N >= cand 0, A >= cand 5
+  zg twin 564112100016099 (0.03 arcsec, mag 18.19, 330 pts): phase-locked A_g = -3.84+-2.75 mmag (A_g/A_r -0.43); zg controls 27: |A| >= |A_g| in 9, median |A| 2.66 mmag
+
+564212100030690 zr P=1.169779838094522 f=0.854862 mag 18.30: A=30.38+-3.20 mmag S/N 9.5; zr controls 85: S/N >= cand 1, A >= cand 6
+  zg twin 564112100014469 (0.04 arcsec, mag 19.67, 290 pts): phase-locked A_g = +4.42+-7.75 mmag (A_g/A_r 0.15); zg controls 33: |A| >= |A_g| in 19, median |A| 5.60 mmag
+
+564212100019430 zr P=1.3338886812264434 f=0.749688 mag 20.59: A=130.28+-13.75 mmag S/N 9.5; zr controls 101: S/N >= cand 0, A >= cand 10
+  no zg object within 1.5 arcsec
+
+564212100019424 zr P=0.5929845702928895 f=1.686385 mag 19.91: A=62.48+-6.78 mmag S/N 9.2; zr controls 65: S/N >= cand 0, A >= cand 8
+  zg twin 564112100014579 (0.05 arcsec, mag 20.76, 173 pts): phase-locked A_g = +9.36+-24.79 mmag (A_g/A_r 0.15); zg controls 43: |A| >= |A_g| in 29, median |A| 23.75 mmag
+
+564212100020586 zr P=0.7804502643978858 f=1.281312 mag 15.65: A=18.05+-0.87 mmag S/N 20.6; zr controls 34: S/N >= cand 0, A >= cand 1
+  zg twin 564112100015451 (0.01 arcsec, mag 15.98, 331 pts): phase-locked A_g = +23.89+-1.61 mmag (A_g/A_r 1.32); zg controls 14: |A| >= |A_g| in 0, median |A| 0.77 mmag

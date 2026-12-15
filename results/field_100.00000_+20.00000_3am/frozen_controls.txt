@@ -1,0 +1,25 @@
+curves read from cache: 625
+
+564212100019430 zr P=1.3338887 d f=0.749688 c/d, mag 20.59, matched controls 101
+  frozen f=0.749688  cand A=130.28+-13.75 mmag (S/N 9.5); controls median A=61.98 mmag, 90th pct 125.80, S/N>4 in 49 of 101; controls with A >= cand: 10 of 101
+  twin-  f=0.253050  cand A=117.64+-15.07 mmag (S/N 7.8); controls median A=62.95 mmag, 90th pct 122.29, S/N>4 in 39 of 101; controls with A >= cand: 11 of 101
+  twin+  f=1.752426  cand A=98.73+-14.18 mmag (S/N 7.0); controls median A=56.42 mmag, 90th pct 106.42, S/N>4 in 42 of 101; controls with A >= cand: 15 of 101
+  clip   9 bright points (>3 MAD) on 8 nights removed: cand A=49.66+-10.75 mmag (S/N 4.6) at the frozen f
+
+564212100019424 zr P=0.5929846 d f=1.686385 c/d, mag 19.91, matched controls 65
+  frozen f=1.686385  cand A=62.48+-6.78 mmag (S/N 9.2); controls median A=36.69 mmag, 90th pct 73.70, S/N>4 in 40 of 65; controls with A >= cand: 8 of 65
+  twin-  f=0.683647  cand A=45.76+-6.98 mmag (S/N 6.6); controls median A=32.08 mmag, 90th pct 63.40, S/N>4 in 28 of 65; controls with A >= cand: 17 of 65
+  twin+  f=2.689122  cand A=57.39+-7.24 mmag (S/N 7.9); controls median A=36.55 mmag, 90th pct 79.75, S/N>4 in 36 of 65; controls with A >= cand: 14 of 65
+  clip   12 bright points (>3 MAD) on 8 nights removed: cand A=35.41+-5.46 mmag (S/N 6.5) at the frozen f
+
+564212100021446 zr P=0.9171697 d f=1.090311 c/d, mag 16.97, matched controls 48
+  frozen f=1.090311  cand A=8.96+-0.90 mmag (S/N 9.9); controls median A=2.39 mmag, 90th pct 7.48, S/N>4 in 1 of 48; controls with A >= cand: 5 of 48
+  twin-  f=0.087573  cand A=7.68+-0.94 mmag (S/N 8.1); controls median A=2.47 mmag, 90th pct 8.57, S/N>4 in 1 of 48; controls with A >= cand: 5 of 48
+  twin+  f=2.093049  cand A=7.38+-0.90 mmag (S/N 8.2); controls median A=2.59 mmag, 90th pct 6.44, S/N>4 in 2 of 48; controls with A >= cand: 5 of 48
+  clip   4 bright points (>3 MAD) on 4 nights removed: cand A=9.26+-0.86 mmag (S/N 10.7) at the frozen f
+
+564212100030690 zr P=1.1697798 d f=0.854862 c/d, mag 18.30, matched controls 85
+  frozen f=0.854862  cand A=30.38+-3.20 mmag (S/N 9.5); controls median A=8.32 mmag, 90th pct 23.46, S/N>4 in 7 of 85; controls with A >= cand: 6 of 85
+  twin-  f=0.147876  cand A=21.41+-3.17 mmag (S/N 6.7); controls median A=7.00 mmag, 90th pct 24.34, S/N>4 in 7 of 85; controls with A >= cand: 10 of 85
+  twin+  f=1.857600  cand A=25.59+-3.25 mmag (S/N 7.9); controls median A=6.75 mmag, 90th pct 25.09, S/N>4 in 8 of 85; controls with A >= cand: 9 of 85
+  clip   26 bright points (>3 MAD) on 11 nights removed: cand A=17.64+-2.76 mmag (S/N 6.4) at the frozen f
