@@ -43,3 +43,18 @@ def test_slow_trickle_hits_total_deadline(monkeypatch):
     monkeypatch.setattr(cache.requests, "get", lambda *a, **k: Slow())
     with pytest.raises(cache.Deadline):
         cache._get("http://example.invalid/")
+
+
+def test_offline_uses_cache_without_http(tmp_path, monkeypatch):
+    import pytest, requests
+    from newstars import cache
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("NEWSTARS_CACHE_ONLY", "0")
+    monkeypatch.setattr(cache, "_get", lambda url: b"cached data")
+    url = "https://example.invalid/"
+    cache.download(url, {"q": 1}, kind="csv")
+    monkeypatch.setenv("NEWSTARS_CACHE_ONLY", "1")
+    monkeypatch.setattr(cache, "_get", lambda url: pytest.fail("offline network call"))
+    assert cache.download(url, {"q": 1}, kind="csv").read_bytes() == b"cached data"
+    with pytest.raises(requests.ConnectionError):
+        cache.download(url, {"q": 2}, kind="csv")

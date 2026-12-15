@@ -36,6 +36,8 @@ def download(url, params, *, kind):
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / (hashlib.sha256(url.encode()).hexdigest() + "." + kind)
     if not path.exists():
+        if os.environ.get("NEWSTARS_CACHE_ONLY") == "1":
+            raise requests.ConnectionError("Missing cached response for " + url)
         attempts = int(os.environ.get("NEWSTARS_ATTEMPTS", 3))
         for attempt in range(attempts):
             try:
