@@ -1,0 +1,186 @@
+{
+  "ra_deg": 149.8367535,
+  "dec_deg": 60.0697774,
+  "ztf": {
+    "releases": {
+      "24": {
+        "raw": 1008,
+        "clean": 1005,
+        "absent_in_newer": 1008
+      },
+      "23": {
+        "raw": 959,
+        "clean": 957,
+        "absent_in_newer": 2
+      },
+      "22": {
+        "raw": 952,
+        "clean": 950,
+        "absent_in_newer": 0
+      },
+      "21": {
+        "raw": 930,
+        "clean": 928,
+        "absent_in_newer": 1
+      },
+      "20": {
+        "raw": 823,
+        "clean": 821,
+        "absent_in_newer": 0
+      }
+    },
+    "distinct_before_quality": 1011,
+    "usable": 1008,
+    "curves": [
+      {
+        "oid": 817103200000099,
+        "band": "zg",
+        "median_position_arcsec": 0.0027059680996076203,
+        "clean": 426,
+        "first_mjd": 58202.2787384,
+        "last_mjd": 60822.3092245
+      },
+      {
+        "oid": 817203200006195,
+        "band": "zr",
+        "median_position_arcsec": 0.03379827210451592,
+        "clean": 536,
+        "first_mjd": 58217.2090278,
+        "last_mjd": 60816.2433796
+      },
+      {
+        "oid": 1821111100001597,
+        "band": "zg",
+        "median_position_arcsec": 0.19088553895777355,
+        "clean": 17,
+        "first_mjd": 58206.2665394,
+        "last_mjd": 60254.443669
+      },
+      {
+        "oid": 1821211100002639,
+        "band": "zr",
+        "median_position_arcsec": 0.1225253398767145,
+        "clean": 29,
+        "first_mjd": 58439.3670718,
+        "last_mjd": 60499.1858333
+      }
+    ],
+    "queries": {
+      "24": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr24",
+        "sha256": "f4e62b93dddfe1e3316776291de9a8b01bc15366d87d28164eee887f02e7266b"
+      },
+      "23": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr23",
+        "sha256": "102b29fc377376a13634209bd4425ed3e854e3b9e3453d3302356bdeb5875300"
+      },
+      "22": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr22",
+        "sha256": "6517ab3d55fb9459eeb119cb5a4f751e69ea075df959142e2dc26be444f26f5c"
+      },
+      "21": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr21",
+        "sha256": "1a044804170a05ca52f59c76bd450d6cebea5b4cc346d5fb64a61bd345e659e6"
+      },
+      "20": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr20",
+        "sha256": "ccb800384465583146fb01a6aa2aaa423bf5d30445d3d5599ef59ab4eb1656f1"
+      },
+      "19": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr19",
+        "failure": "HTTP 400"
+      },
+      "18": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr18",
+        "failure": "HTTP 400"
+      },
+      "25": {
+        "method": "GET",
+        "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+149.8367535+60.0697774+0.00055556&BANDNAME=g%2Cr&FORMAT=csv&BAD_CATFLAGS_MASK=32768&COLLECTION=ztf_dr25",
+        "failure": "HTTP 400"
+      }
+    },
+    "cone_arcsec": 2,
+    "documentation": "https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html",
+    "release_notes": "https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr24/ztf_release_notes_dr24.pdf",
+    "selection": "Retain newest record per expid before ztf.clean. Median positions within 1.5 arcsec. All OIDs, including short curves in the secondary grid."
+  },
+  "crts": {
+    "master_id": 1160028017615,
+    "median_position_arcsec": 0.8213458209213835,
+    "raw": 48,
+    "usable": 46,
+    "nights": 26,
+    "median_error_mag": 0.3456263935986955,
+    "first_mjd": 54144.2634388194,
+    "last_mjd": 57431.2560844095,
+    "median_epoch_offset_arcsec": 1.6230744329786733,
+    "cone_arcsec": 5,
+    "query": {
+      "method": "GET",
+      "url": "http://nunuku.caltech.edu/cgi-bin/getcssconedb_release_imgN.cgi?RADec=149.8367535+%2B60.0697774&Rad=0.08333333&IMG=nun&DB=photcat&.submit=Submit&OUT=csv&SHORT=long",
+      "sha256": "d03cbeba7730e7a847e80f363d97cbbb43c09660dd2e495c41415e05ae0564d9"
+    },
+    "download": {
+      "method": "GET",
+      "url": "http://nunuku.caltech.edu/DataRelease/upload/result_web_fileR7Dyxr.csv",
+      "sha256": "742a4262782392c9600bdae5bf5497f21766d107f60681b2748b16f8ae12c036"
+    },
+    "passband": "unfiltered, approximately calibrated to V",
+    "selection": "One MasterID within 2 arcsec by median position. Flags=Blend=0, positive FWHM and uncertainty, finite times, coordinates and magnitudes.",
+    "time": "Archive MJD taken as UTC, geocentric to heliocentric correction",
+    "documentation": "http://nunuku.caltech.edu/DataRelease/usage_cone.html",
+    "orphancat": {
+      "method": "GET",
+      "url": "http://nunuku.caltech.edu/cgi-bin/getcssconedb_release_imgN.cgi?RADec=149.8367535+%2B60.0697774&Rad=0.08333333&IMG=nun&DB=orphancat&.submit=Submit&OUT=csv&SHORT=long",
+      "sha256": "0d6782c5dbaf80d4192aefab316df6038f7159b11723dd47e1d087b330759005",
+      "status": "unknown (no usable response)"
+    }
+  },
+  "atlas_forced": {
+    "method": "GET",
+    "url": "https://fallingstar-data.com/forcedphot/apiguide/",
+    "sha256": "3ca753ae9eaee77f837a4be8cccfe37461fb26e8b8fd443b02cd18684cabcd42",
+    "status": "account and API token required, no photometry requested"
+  },
+  "asas_sn_sky_patrol_v2": {
+    "method": "POST",
+    "url": "http://asassn-lb01.ifa.hawaii.edu:9006/lookup_cone/radius0.001388888888888889_ra149.8367535_dec60.0697774",
+    "json": {
+      "catalog": "master_list",
+      "cols": [
+        "asas_sn_id",
+        "ra_deg",
+        "dec_deg",
+        "catalog_sources"
+      ],
+      "format": "arrow",
+      "download": false
+    },
+    "failure": "ConnectTimeout",
+    "cone_arcsec": 5,
+    "status": "unknown",
+    "documentation": "https://asas-sn.github.io/skypatrol/queries.html"
+  },
+  "asas_sn_on_demand": {
+    "method": "GET",
+    "url": "https://asas-sn.osu.edu/",
+    "sha256": "39a24a299efea2cb263cc509ac22f599039717dc6f0b1733653714a429966334",
+    "status": "on-demand form requires reCAPTCHA"
+  },
+  "asas_sn_osu_photometry_database": {
+    "method": "GET",
+    "url": "https://asas-sn.osu.edu/photometry?ra=149.8367535&dec=60.0697774&radius=0.10",
+    "sha256": "454434676413f95e8f91994b520393df8177864aefd45ea7be3400f065e00e33",
+    "cone_arcsec": 6,
+    "status": "empty",
+    "rows": 0
+  }
+}
