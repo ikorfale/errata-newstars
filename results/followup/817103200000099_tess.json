@@ -1,0 +1,150 @@
+{
+  "oid": 817103200000099,
+  "available": [
+    21,
+    47,
+    48,
+    74,
+    75
+  ],
+  "sectors": [
+    {
+      "sector": 74,
+      "file": "tess-s0074-1-4_149.836753_60.069777_7x7_astrocut.fits",
+      "xy": [
+        3.222630649719915,
+        3.5545467837332048
+      ],
+      "quality_zero": 7816,
+      "used": 7816,
+      "pixels": 4,
+      "cadence_s": 200.002644736378,
+      "tests": [
+        {
+          "period": 0.05150829654324261,
+          "status": "tested",
+          "amplitude_e_per_s": 0.08557338717168513,
+          "nearby_median_e_per_s": 0.035416627903620296,
+          "ratio": 2.416192399924607,
+          "nearby_at_least_as_large": 3,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.048978621089898165,
+          "status": "tested",
+          "amplitude_e_per_s": 0.04640791032847357,
+          "nearby_median_e_per_s": 0.04745273307535843,
+          "ratio": 0.9779818215059266,
+          "nearby_at_least_as_large": 19,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.05150830499956375,
+          "status": "tested",
+          "amplitude_e_per_s": 0.08556662007772615,
+          "nearby_median_e_per_s": 0.03541052373040107,
+          "ratio": 2.4164178064461797,
+          "nearby_at_least_as_large": 3,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.04668576825027611,
+          "status": "tested",
+          "amplitude_e_per_s": 0.03016587031609188,
+          "nearby_median_e_per_s": 0.04911142312336647,
+          "ratio": 0.6142332760408121,
+          "nearby_at_least_as_large": 29,
+          "nearby_bins": 36
+        }
+      ]
+    },
+    {
+      "sector": 75,
+      "file": "tess-s0075-1-3_149.836753_60.069777_7x7_astrocut.fits",
+      "xy": [
+        3.3817399180191554,
+        3.2843588805409922
+      ],
+      "quality_zero": 7272,
+      "used": 7272,
+      "pixels": 4,
+      "cadence_s": 199.9982543347869,
+      "tests": [
+        {
+          "period": 0.05150829654324261,
+          "status": "tested",
+          "amplitude_e_per_s": 0.008281790332161863,
+          "nearby_median_e_per_s": 0.04848213435662255,
+          "ratio": 0.17082148799892077,
+          "nearby_at_least_as_large": 36,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.048978621089898165,
+          "status": "tested",
+          "amplitude_e_per_s": 0.008391657527740699,
+          "nearby_median_e_per_s": 0.04957753211657315,
+          "ratio": 0.16926331685911958,
+          "nearby_at_least_as_large": 36,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.05150830499956375,
+          "status": "tested",
+          "amplitude_e_per_s": 0.008292746993790736,
+          "nearby_median_e_per_s": 0.04848817162648781,
+          "ratio": 0.17102618464707436,
+          "nearby_at_least_as_large": 36,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.04668576825027611,
+          "status": "tested",
+          "amplitude_e_per_s": 0.07637895008983969,
+          "nearby_median_e_per_s": 0.04317253911431981,
+          "ratio": 1.7691558489897972,
+          "nearby_at_least_as_large": 8,
+          "nearby_bins": 36
+        }
+      ]
+    }
+  ],
+  "combined": [
+    {
+      "period": 0.05150829654324261,
+      "status": "tested",
+      "amplitude_e_per_s": 0.04710173787549073,
+      "nearby_median_e_per_s": 0.03524036639577871,
+      "ratio": 1.3365847944513098,
+      "nearby_at_least_as_large": 7,
+      "nearby_bins": 36
+    },
+    {
+      "period": 0.048978621089898165,
+      "status": "tested",
+      "amplitude_e_per_s": 0.02782107032103798,
+      "nearby_median_e_per_s": 0.03014172061515904,
+      "ratio": 0.9230086986821202,
+      "nearby_at_least_as_large": 19,
+      "nearby_bins": 36
+    },
+    {
+      "period": 0.05150830499956375,
+      "status": "tested",
+      "amplitude_e_per_s": 0.04710390904693882,
+      "nearby_median_e_per_s": 0.03523571365317859,
+      "ratio": 1.3368229039030577,
+      "nearby_at_least_as_large": 7,
+      "nearby_bins": 36
+    },
+    {
+      "period": 0.04668576825027611,
+      "status": "tested",
+      "amplitude_e_per_s": 0.03666890866324778,
+      "nearby_median_e_per_s": 0.032711991747858535,
+      "ratio": 1.1209622741986747,
+      "nearby_at_least_as_large": 16,
+      "nearby_bins": 36
+    }
+  ]
+}

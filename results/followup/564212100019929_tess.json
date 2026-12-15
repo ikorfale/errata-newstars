@@ -1,0 +1,136 @@
+{
+  "oid": 564212100019929,
+  "available": [
+    43,
+    44,
+    45,
+    71,
+    72,
+    1751
+  ],
+  "sectors": [
+    {
+      "sector": 71,
+      "file": "tess-s0071-3-3_99.954927_20.020199_7x7_astrocut.fits",
+      "xy": [
+        3.087920661391509,
+        3.8433425215982124
+      ],
+      "quality_zero": 9373,
+      "used": 9373,
+      "pixels": 4,
+      "cadence_s": 200.01701083383523,
+      "tests": [
+        {
+          "period": 0.9279465824997332,
+          "status": "tested",
+          "amplitude_e_per_s": 0.1791833343081016,
+          "nearby_median_e_per_s": 0.17566975160325024,
+          "ratio": 1.020001068327271,
+          "nearby_at_least_as_large": 17,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.9279114448785626,
+          "status": "tested",
+          "amplitude_e_per_s": 0.17934915861482562,
+          "nearby_median_e_per_s": 0.1756489324670148,
+          "ratio": 1.021066032658671,
+          "nearby_at_least_as_large": 17,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.48131211406039837,
+          "status": "tested",
+          "amplitude_e_per_s": 0.012983017208050887,
+          "nearby_median_e_per_s": 0.10022661714622827,
+          "ratio": 0.1295366198891954,
+          "nearby_at_least_as_large": 36,
+          "nearby_bins": 36
+        },
+        {
+          "period": 13.347351936189035,
+          "status": "outside detrended band"
+        }
+      ]
+    },
+    {
+      "sector": 72,
+      "file": "tess-s0072-1-1_99.954927_20.020199_7x7_astrocut.fits",
+      "xy": [
+        3.2469137823181846,
+        3.324002202269692
+      ],
+      "quality_zero": 9045,
+      "used": 9045,
+      "pixels": 4,
+      "cadence_s": 200.01222018327098,
+      "tests": [
+        {
+          "period": 0.9279465824997332,
+          "status": "tested",
+          "amplitude_e_per_s": 0.15976483868818261,
+          "nearby_median_e_per_s": 0.10242257930422458,
+          "ratio": 1.5598595521953709,
+          "nearby_at_least_as_large": 8,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.9279114448785626,
+          "status": "tested",
+          "amplitude_e_per_s": 0.16000559814609705,
+          "nearby_median_e_per_s": 0.10239382572296211,
+          "ratio": 1.5626488903638585,
+          "nearby_at_least_as_large": 8,
+          "nearby_bins": 36
+        },
+        {
+          "period": 0.48131211406039837,
+          "status": "tested",
+          "amplitude_e_per_s": 0.05621159044763734,
+          "nearby_median_e_per_s": 0.08778589068790234,
+          "ratio": 0.6403260251408919,
+          "nearby_at_least_as_large": 31,
+          "nearby_bins": 36
+        },
+        {
+          "period": 13.347351936189035,
+          "status": "outside detrended band"
+        }
+      ]
+    }
+  ],
+  "combined": [
+    {
+      "period": 0.9279465824997332,
+      "status": "tested",
+      "amplitude_e_per_s": 0.16940018773664117,
+      "nearby_median_e_per_s": 0.10146753625440352,
+      "ratio": 1.6695013399351113,
+      "nearby_at_least_as_large": 7,
+      "nearby_bins": 36
+    },
+    {
+      "period": 0.9279114448785626,
+      "status": "tested",
+      "amplitude_e_per_s": 0.16962968285593563,
+      "nearby_median_e_per_s": 0.10122554756607566,
+      "ratio": 1.6757595975977182,
+      "nearby_at_least_as_large": 7,
+      "nearby_bins": 36
+    },
+    {
+      "period": 0.48131211406039837,
+      "status": "tested",
+      "amplitude_e_per_s": 0.023080331322017877,
+      "nearby_median_e_per_s": 0.07142018917107766,
+      "ratio": 0.3231625621535667,
+      "nearby_at_least_as_large": 34,
+      "nearby_bins": 36
+    },
+    {
+      "period": 13.347351936189035,
+      "status": "outside detrended band"
+    }
+  ]
+}
