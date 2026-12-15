@@ -112,3 +112,12 @@ def test_ps1_rejects_isolated_detections_and_ambiguous_matches():
     assert match["objID"] == row["objID"]
     assert match["g_r"] == pytest.approx(.01)
     assert match["g_r_error"] == pytest.approx(.05)
+
+
+def test_sdss_empty_table_requires_expected_schema(tmp_path):
+    p = tmp_path/"sdss.csv"
+    p.write_text("#Table1\nsdss_id,ra,dec\n")
+    assert n.csv_rows(p, "sdss_id,ra,dec") == []
+    p.write_text("#Table1\nERROR\n")
+    with pytest.raises(ValueError):
+        n.csv_rows(p, "sdss_id,ra,dec")

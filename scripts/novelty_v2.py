@@ -256,6 +256,13 @@ def collect():
     log["sdss_dr17_spec"] = checked(
         "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch", dict(cmd=query, format="csv"),
         lambda p: cone(csv_rows(p, "specObjID,ra,dec,class,subclass,z")))
+    # DR20 ALLSPEC includes SDSS-V. The bounding box encloses this target's
+    # 5″ cone and limits the work before the exact spherical distance test.
+    query = ("SELECT sdss_id,ra,dec FROM allspec WHERE ra BETWEEN 149.8339 AND 149.8396 "
+             f"AND dec BETWEEN 60.0683 AND 60.0712 AND dbo.fDistanceArcMinEq(ra,dec,{RA},{DEC})<={RADIUS/60}")
+    log["sdss_dr20_allspec"] = checked(
+        "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch", dict(cmd=query, format="csv"),
+        lambda p: cone(csv_rows(p, "sdss_id,ra,dec")))
     log["sdss_dr16_image"] = vizier("V/154/sdss16", "objID,RA_ICRS,DE_ICRS,SDSS16,SpecObjID,class,"
                                     "umag,e_umag,gmag,e_gmag,rmag,e_rmag,imag,e_imag,zmag,e_zmag,clean")
     gaia_rows = log["gaia_dr3"]["cone"].get("data", [])
