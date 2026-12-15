@@ -1,0 +1,29 @@
+{
+  "center_deg": [
+    100.0,
+    20.0
+  ],
+  "inner_exclusive_arcmin": 3.0,
+  "outer_inclusive_arcmin": 3.24,
+  "cached_tiles": 52,
+  "tile_arcmin": 0.75,
+  "closest_previous_curve_arcsec": 6.130678413380267,
+  "input_curves": 123,
+  "searched": 122,
+  "significant": 9,
+  "outcomes": {
+    "below significance": 113,
+    "passed": 1,
+    "ambiguous cadence": 2,
+    "no replication": 3,
+    "unconfirmed single band": 1,
+    "unstable phase": 1,
+    "common in controls": 1,
+    "insufficient data": 1
+  },
+  "catalogue": {
+    "known": 1
+  },
+  "periodic_vsx": 0,
+  "recovered_vsx": 0
+}
