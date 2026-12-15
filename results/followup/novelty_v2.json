@@ -1,0 +1,676 @@
+{
+  "ra_deg": 149.8367535,
+  "dec_deg": 60.0697774,
+  "radius_arcsec": 5,
+  "galactic_longitude_deg": 152.2991681420881,
+  "gaia_dr3": {
+    "tables": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+tap_schema.tables+WHERE+table_name+LIKE+%27gaiadr3.vari%25%27+ORDER+BY+table_name",
+      "cache": "data/cache/cb8e67ea981e0433b283c6ad19f7164e38d23f12dca4ae4f1688c8781c3ae8a5.novelty",
+      "sha256": "b0d69aab28e396c92710458ceb0818a4b6264b3d18141b3f54177b9c7569279e",
+      "fetched_utc": "2026-12-15T16:39:46+00:00",
+      "status": "ok",
+      "data": [
+        "gaiadr3.vari_agn",
+        "gaiadr3.vari_cepheid",
+        "gaiadr3.vari_classifier_class_definition",
+        "gaiadr3.vari_classifier_definition",
+        "gaiadr3.vari_classifier_result",
+        "gaiadr3.vari_compact_companion",
+        "gaiadr3.vari_eclipsing_binary",
+        "gaiadr3.vari_epoch_radial_velocity",
+        "gaiadr3.vari_long_period_variable",
+        "gaiadr3.vari_microlensing",
+        "gaiadr3.vari_ms_oscillator",
+        "gaiadr3.vari_planetary_transit",
+        "gaiadr3.vari_planetary_transit_13june2022",
+        "gaiadr3.vari_rad_vel_statistics",
+        "gaiadr3.vari_rotation_modulation",
+        "gaiadr3.vari_rrlyrae",
+        "gaiadr3.vari_short_timescale",
+        "gaiadr3.vari_spurious_signals",
+        "gaiadr3.vari_summary"
+      ]
+    },
+    "source_tables": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+tap_schema.columns+WHERE+table_name+LIKE+%27gaiadr3.vari%25%27+AND+column_name%3D%27source_id%27+ORDER+BY+table_name",
+      "cache": "data/cache/4902f5874aa6298a4568b8bfe961d5ef172a2f3a37e72d46be5be3cf2f7d79a5.novelty",
+      "sha256": "36d8a04fcddd876c4dfb8d1a928d9e8af14349886c10a999b4d20a50157fac0c",
+      "fetched_utc": "2026-12-15T16:40:46+00:00",
+      "status": "ok",
+      "data": [
+        "gaiadr3.vari_agn",
+        "gaiadr3.vari_cepheid",
+        "gaiadr3.vari_classifier_result",
+        "gaiadr3.vari_compact_companion",
+        "gaiadr3.vari_eclipsing_binary",
+        "gaiadr3.vari_epoch_radial_velocity",
+        "gaiadr3.vari_long_period_variable",
+        "gaiadr3.vari_microlensing",
+        "gaiadr3.vari_ms_oscillator",
+        "gaiadr3.vari_planetary_transit",
+        "gaiadr3.vari_planetary_transit_13june2022",
+        "gaiadr3.vari_rad_vel_statistics",
+        "gaiadr3.vari_rotation_modulation",
+        "gaiadr3.vari_rrlyrae",
+        "gaiadr3.vari_short_timescale",
+        "gaiadr3.vari_spurious_signals",
+        "gaiadr3.vari_summary"
+      ]
+    },
+    "cone": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cref_epoch%2Cphot_g_mean_mag%2Cbp_rp%2Cphot_bp_mean_flux_over_error%2Cphot_rp_mean_flux_over_error%2Cphot_bp_rp_excess_factor%2Cparallax%2Cparallax_error%2Cpmra%2Cpmra_error%2Cpmdec%2Cpmdec_error%2Cpmra_pmdec_corr%2Cruwe%2Cphot_variable_flag%2Chas_epoch_photometry+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8367535%2C60.0697774%2C5.%2F3600.%29%29",
+      "cache": "data/cache/743aacdb3778a6738eceeb08dda32e0a07a2e50657315125ad92b28cd001b864.novelty",
+      "sha256": "3ccc7e1bb811662e67a55f3446bddf8595cdbc425b96daba6729676d362ec308",
+      "fetched_utc": "2026-12-15T16:40:00+00:00",
+      "status": "ok",
+      "data": [
+        {
+          "source_id": "1050195473254229248",
+          "ra": "149.8367132863982",
+          "dec": "60.06975893092041",
+          "ref_epoch": "2016.0",
+          "phot_g_mean_mag": "20.35761",
+          "bp_rp": "0.13910484",
+          "phot_bp_mean_flux_over_error": "11.394933",
+          "phot_rp_mean_flux_over_error": "10.863433",
+          "phot_bp_rp_excess_factor": "1.26118",
+          "parallax": "-0.3563420380505338",
+          "parallax_error": "0.49768484",
+          "pmra": "-1.7336058438497883",
+          "pmra_error": "0.40968117",
+          "pmdec": "-1.7296185226723981",
+          "pmdec_error": "0.46072072",
+          "pmra_pmdec_corr": "-0.10826676",
+          "ruwe": "0.94799185",
+          "phot_variable_flag": "NOT_AVAILABLE",
+          "has_epoch_photometry": "false",
+          "arcsec": 0.09817419817271154
+        }
+      ]
+    },
+    "join1": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+g.source_id%2Cv0.source_id+AS+vari_agn%2Cv1.source_id+AS+vari_cepheid%2Cv2.source_id+AS+vari_classifier_result%2Cv3.source_id+AS+vari_compact_companion%2Cv4.source_id+AS+vari_eclipsing_binary%2Cv5.source_id+AS+vari_epoch_radial_velocity+FROM+gaiadr3.gaia_source+AS+g+LEFT+OUTER+JOIN+gaiadr3.vari_agn+AS+v0+ON+v0.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_cepheid+AS+v1+ON+v1.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_classifier_result+AS+v2+ON+v2.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_compact_companion+AS+v3+ON+v3.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_eclipsing_binary+AS+v4+ON+v4.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_epoch_radial_velocity+AS+v5+ON+v5.source_id%3Dg.source_id+WHERE+g.source_id+IN+%281050195473254229248%29",
+      "cache": "data/cache/de80dd3961edc375729d62e9e9be5a9ae5e323fd39630204f17582645b08ee22.novelty",
+      "sha256": "20deab7df72c0006c6301d70af7e7d8fc92ae458347f5f548618b04678246c0c",
+      "fetched_utc": "2026-12-15T16:41:14+00:00",
+      "status": "ok",
+      "data": {
+        "vari_agn": [],
+        "vari_cepheid": [],
+        "vari_classifier_result": [],
+        "vari_compact_companion": [],
+        "vari_eclipsing_binary": [],
+        "vari_epoch_radial_velocity": []
+      }
+    },
+    "join2": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+g.source_id%2Cv0.source_id+AS+vari_long_period_variable%2Cv1.source_id+AS+vari_microlensing%2Cv2.source_id+AS+vari_ms_oscillator%2Cv3.source_id+AS+vari_planetary_transit%2Cv4.source_id+AS+vari_planetary_transit_13june2022%2Cv5.source_id+AS+vari_rad_vel_statistics+FROM+gaiadr3.gaia_source+AS+g+LEFT+OUTER+JOIN+gaiadr3.vari_long_period_variable+AS+v0+ON+v0.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_microlensing+AS+v1+ON+v1.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_ms_oscillator+AS+v2+ON+v2.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_planetary_transit+AS+v3+ON+v3.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_planetary_transit_13june2022+AS+v4+ON+v4.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_rad_vel_statistics+AS+v5+ON+v5.source_id%3Dg.source_id+WHERE+g.source_id+IN+%281050195473254229248%29",
+      "cache": "data/cache/2ccf47aee009f91435163a68b70bd57b8564b245331cdfdcec973a53464e49f9.novelty",
+      "sha256": "e869f6deaa8301b7a5835bb6dd1d9a8dbc89144a3d496b6e9b770bdfab332797",
+      "fetched_utc": "2026-12-15T16:41:47+00:00",
+      "status": "ok",
+      "data": {
+        "vari_long_period_variable": [],
+        "vari_microlensing": [],
+        "vari_ms_oscillator": [],
+        "vari_planetary_transit": [],
+        "vari_planetary_transit_13june2022": [],
+        "vari_rad_vel_statistics": []
+      }
+    },
+    "join3": {
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+g.source_id%2Cv0.source_id+AS+vari_rotation_modulation%2Cv1.source_id+AS+vari_rrlyrae%2Cv2.source_id+AS+vari_short_timescale%2Cv3.source_id+AS+vari_spurious_signals%2Cv4.source_id+AS+vari_summary+FROM+gaiadr3.gaia_source+AS+g+LEFT+OUTER+JOIN+gaiadr3.vari_rotation_modulation+AS+v0+ON+v0.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_rrlyrae+AS+v1+ON+v1.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_short_timescale+AS+v2+ON+v2.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_spurious_signals+AS+v3+ON+v3.source_id%3Dg.source_id+LEFT+OUTER+JOIN+gaiadr3.vari_summary+AS+v4+ON+v4.source_id%3Dg.source_id+WHERE+g.source_id+IN+%281050195473254229248%29",
+      "cache": "data/cache/9c1edfd591c71fe79b2b1243ecd0aa53e35d29b0232e67b4a3f01f208146e2c8.novelty",
+      "sha256": "b22c07bf409019348c9fd7b7f812592228f55eb81f872ae3d426c660bec176da",
+      "fetched_utc": "2026-12-15T16:44:03+00:00",
+      "status": "ok",
+      "data": {
+        "vari_rotation_modulation": [],
+        "vari_rrlyrae": [],
+        "vari_short_timescale": [],
+        "vari_spurious_signals": [],
+        "vari_summary": []
+      }
+    }
+  },
+  "simbad.cds.unistra.fr": {
+    "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8367535%2C60.0697774%2C5.%2F3600.%29%29",
+    "status": "unknown",
+    "reason": "HTTP 404",
+    "cache": "data/cache/b3e21f3b8c7c7df99c1598a8511b28c71e83cf7015dafa11d285f311ca7cb11a.novelty-failure",
+    "fetched_utc": "2026-12-15T16:46:50+00:00"
+  },
+  "simbad.cfa.harvard.edu": {
+    "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+main_id%2Cotype%2Cra%2Cdec+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C149.8367535%2C60.0697774%2C5.%2F3600.%29%29",
+    "cache": "data/cache/7e3f236b9d0cde022c8ff659419f20af910a4310168166c5213867f1cd4aca26.novelty",
+    "sha256": "df0c9928244da22a13a5d5ead832cf20f2b0d654e485a4fbbc0e4de1cd10a5bd",
+    "fetched_utc": "2026-12-15T16:41:00+00:00",
+    "status": "ok",
+    "data": []
+  },
+  "www.aavso.org/vsx": {
+    "url": "https://www.aavso.org/vsx/index.php?view=api.list&ra=149.8367535&dec=60.0697774&radius=0.001388888888888889&format=json",
+    "status": "unknown",
+    "reason": "HTTP 403",
+    "cache": "data/cache/059cc79baf59a4df0d42b9d7cc67c85fd4daf6c106a3ea6ac475d5c88bd21f19.novelty-failure",
+    "fetched_utc": "2026-12-15T16:46:53+00:00"
+  },
+  "vsx.aavso.org": {
+    "url": "https://vsx.aavso.org/index.php?view=api.list&ra=149.8367535&dec=60.0697774&radius=0.001388888888888889&format=json",
+    "cache": "data/cache/ac448717e6368e77ead02adc677b96713b4517ee04b98697b03a236508003302.novelty",
+    "sha256": "9430149012af1f521d20df8252c0953bbc9bd19f2ed354eaca8d9ef4430ce53f",
+    "fetched_utc": "2026-12-15T16:41:44+00:00",
+    "status": "ok",
+    "data": []
+  },
+  "vizier": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=B%2Fvsx%2Fvsx%2CJ%2FAJ%2F156%2F241%2Ftable4%2CJ%2FApJS%2F249%2F18%2Ftable2%2CJ%2FApJS%2F249%2F18%2Ftable3%2CJ%2FApJS%2F213%2F9%2Ftable3%2CII%2F335%2Fgalex_ais%2CV%2F164%2Fdr5&-c=149.8367535%2B60.0697774&-c.rs=5&-out=%2A&-out.add=_RAJ2000%2C_DEJ2000&-out.max=unlimited",
+    "cache": "data/cache/fb72a0d1ab58d1887180fe6f8ee1827a7e10dca9f48c4e685c889ddcca97173c.novelty",
+    "sha256": "eb5ebcdcadd43e15f3cea8776a5b660ed493268b4cebb6cfe29d874400279ef8",
+    "fetched_utc": "2026-12-15T16:42:43+00:00",
+    "status": "ok",
+    "data": {
+      "B/vsx/vsx": {
+        "description": "Variable Star indeX, Version 2026-10-18 (\\originalcolumnnames)",
+        "rows": []
+      },
+      "J/AJ/156/241/table4": {
+        "description": "*ATLAS catalog of candidate variable stars",
+        "rows": []
+      },
+      "J/ApJS/249/18/table2": {
+        "description": "ZTF variables catalog",
+        "rows": []
+      },
+      "J/ApJS/249/18/table3": {
+        "description": "ZTF suspected variables catalog",
+        "rows": []
+      },
+      "J/ApJS/213/9/table3": {
+        "description": "Periodic Variable Catalog",
+        "rows": []
+      },
+      "II/335/galex_ais": {
+        "description": "the revised GALEX catalog of UV sources (GUVcat_AIS) from GR6+7 (82,992,086 sources)",
+        "rows": []
+      },
+      "V/164/dr5": {
+        "description": "LAMOST DR5 catalog (04/07/2019 version)",
+        "rows": []
+      }
+    }
+  },
+  "xray": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FA%2BA%2F588%2FA103%2Fcat2rxs%2CJ%2FA%2BA%2F682%2FA34%2Ferass1-m%2CJ%2FA%2BA%2F682%2FA34%2Ferass1-s%2CJ%2FA%2BA%2F682%2FA34%2Ferass1-h&-c=149.8367535%2B60.0697774&-c.rs=5&-out=%2A&-out.add=_RAJ2000%2C_DEJ2000&-out.max=unlimited",
+    "cache": "data/cache/5c8ab782b37c072f79edb1071d4beab6a82a61e591ea52fd89b8c1593fbf3ed4.novelty",
+    "sha256": "4c85bf76fd54fc50c66f152abf729a5b2bf6c43de372d3b78da4b05e986d10df",
+    "fetched_utc": "2026-12-15T16:41:07+00:00",
+    "status": "ok",
+    "data": {
+      "J/A+A/588/A103/cat2rxs": {
+        "description": "Catalogue of 135118 2RXS ROSAT sources",
+        "rows": []
+      },
+      "J/A+A/682/A34/erass1-m": {
+        "description": "All extended X-ray sources and all point-like X-ray sources with detection likelihood >6, detected over a broad 0.2-2.3keV band",
+        "rows": []
+      },
+      "J/A+A/682/A34/erass1-s": {
+        "description": "Point-like X-ray sources with detection likelihood 5<DET_LIKE<6, detected over a broad 0.2-2.3keV band",
+        "rows": []
+      },
+      "J/A+A/682/A34/erass1-h": {
+        "description": "All X-ray sources detected in the 2.3-5keV band with detection likelihood DET_LIKE>12",
+        "rows": []
+      }
+    }
+  },
+  "erosita_de": {
+    "status": "unknown",
+    "reason": "Outside western Galactic hemisphere",
+    "source": "https://erosita.mpe.mpg.de/dr2/AllSkySurveyData_dr2/"
+  },
+  "specialized": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=V%2F162%2CJ%2FApJS%2F273%2F7%2CJ%2FMNRAS%2F524%2F3769%2CJ%2FAJ%2F159%2F198%2CJ%2FAJ%2F162%2F94%2CJ%2FApJS%2F259%2F11&-c=149.8367535%2B60.0697774&-c.rs=5&-out=%2A&-out.add=_RAJ2000%2C_DEJ2000&-out.max=unlimited",
+    "cache": "data/cache/e89433b486f987e2481d4d858ea70d7ee8091b60ebf1b283eb50e9276f67e346.novelty",
+    "sha256": "3c2229580f6457b5aea582f4c4c6f00b424f770dfb0fa5a6f3c71d5a2ba3b867",
+    "fetched_utc": "2026-12-15T16:43:39+00:00",
+    "status": "ok",
+    "data": {
+      "V/162/dr11l": {
+        "description": "LAMOST LRS General Catalog",
+        "rows": []
+      },
+      "V/162/dr11sl": {
+        "description": "LAMOST LRS A, F, G and K Star Catalog",
+        "rows": []
+      },
+      "V/162/dr11al": {
+        "description": "LAMOST LRS Line-Index Catalog of A Type Stars",
+        "rows": []
+      },
+      "V/162/dr11ml": {
+        "description": "LAMOST LRS Catalog of gM, dM, and sdM Stars",
+        "rows": []
+      },
+      "V/162/dr11cvl": {
+        "description": "LAMOST LRS Catalog of Cataclysmic Variable Stars",
+        "rows": []
+      },
+      "V/162/dr11wdl": {
+        "description": "LAMOST LRS Catalog of White Dwarf Stars",
+        "rows": []
+      },
+      "V/162/dr11qsol": {
+        "description": "LAMOST LRS Catalog of Emission Line Features of QSOs",
+        "rows": []
+      },
+      "V/162/dr11mel": {
+        "description": "LAMOST LRS Multiple Epoch Catalog",
+        "rows": []
+      },
+      "V/162/dr11pl": {
+        "description": "LAMOST LRS Observed Plate Information Catalog",
+        "rows": []
+      },
+      "V/162/dr11il": {
+        "description": "LAMOST LRS Input Catalog",
+        "rows": []
+      },
+      "V/162/dr11m": {
+        "description": "LAMOST MRS General Catalog",
+        "rows": []
+      },
+      "V/162/dr11sm": {
+        "description": "LAMOST MRS Parameter Catalogue",
+        "rows": []
+      },
+      "V/162/dr11mem": {
+        "description": "LAMOST MRS Multiple Epoch Catalog",
+        "rows": []
+      },
+      "V/162/dr11pm": {
+        "description": "LAMOST MRS Observed Plate Information Catalog",
+        "rows": []
+      },
+      "V/162/dr11im": {
+        "description": "LAMOST MRS Input Catalog",
+        "rows": []
+      },
+      "J/ApJS/273/7/table4": {
+        "description": "Multi-mode delta Sct stars in ZTF DR20",
+        "rows": []
+      },
+      "J/ApJS/273/7/table3": {
+        "description": "Periods of triple- and quadruple-mode delta Scuti stars",
+        "rows": []
+      },
+      "J/ApJS/273/7/table5": {
+        "description": "Comparison of the first periods and second periods of multimode {delta} Sct stars determined by our catalog and the OGLE catalog",
+        "rows": []
+      },
+      "J/MNRAS/524/3769/table1": {
+        "description": "Astrometric, photometric and periodic classes informations of hot subdwarf B selected stars",
+        "rows": []
+      },
+      "J/AJ/159/198/table1": {
+        "description": "Known confirmed cataclysmic variables (CVs)",
+        "rows": []
+      },
+      "J/AJ/159/198/table2": {
+        "description": "The Zwicky Transient Facility (ZTF) strong CV candidates",
+        "rows": []
+      },
+      "J/AJ/159/198/table3": {
+        "description": "The Zwicky Transient Facility (ZTF) possible CV candidates",
+        "rows": []
+      },
+      "J/AJ/162/94/table1": {
+        "description": "Known confirmed catclysmic variables",
+        "rows": []
+      },
+      "J/AJ/162/94/table2": {
+        "description": "Catclysmic variables candidates",
+        "rows": []
+      },
+      "J/ApJS/259/11/table4": {
+        "description": "LAMOST variable source candidates catalog",
+        "rows": []
+      }
+    }
+  },
+  "lamost_dr12_lrs": {
+    "url": "https://www.lamost.org/dr12/v2.0/voservice/conesearch?RA=149.8367535&DEC=60.0697774&SR=0.001388888888888889",
+    "cache": "data/cache/beb7f2304f73f1d6ac97c098dd2b5d23d7d5b71b7d9473b92728db09d040d129.novelty",
+    "sha256": "71a263ebbfbd469bfc7105824d77971e5b77bf7c57f66eba943ee8d6f42d13bb",
+    "fetched_utc": "2026-12-15T16:43:13+00:00",
+    "status": "ok",
+    "data": {
+      "LAMOST": {
+        "description": null,
+        "rows": []
+      }
+    }
+  },
+  "lamost_dr12_mrs": {
+    "url": "https://www.lamost.org/dr12/v2.0/medvoservice/conesearch?RA=149.8367535&DEC=60.0697774&SR=0.001388888888888889",
+    "cache": "data/cache/008e189352bb5f8486975f14bc8649960fa44f03116b0668639a32c583055c01.novelty",
+    "sha256": "dcba69a4fe4b9da4ba6c14b3653891fc75817262f1457160475b4319996e675d",
+    "fetched_utc": "2026-12-15T16:43:24+00:00",
+    "status": "ok",
+    "data": {
+      "LAMOST": {
+        "description": null,
+        "rows": []
+      }
+    }
+  },
+  "sdss_dr17_spec": {
+    "url": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+s.specObjID%2Cs.ra%2Cs.dec%2Cs.class%2Cs.subclass%2Cs.z+FROM+dbo.fGetNearbySpecObjEq%28149.8367535%2C60.0697774%2C0.08333333333333333%29+AS+n+JOIN+SpecObjAll+AS+s+ON+s.specObjID%3Dn.specObjID&format=csv",
+    "cache": "data/cache/e3b3635b2f77af52dc1b58bb25c7fce36e2fc9cffea41a0a9bd9c0bf9496bc05.novelty",
+    "sha256": "cf495050b9ba23270de64d1baa9395d5fad2f2d610636f485c27d43424afdf17",
+    "fetched_utc": "2026-12-15T16:41:23+00:00",
+    "status": "ok",
+    "data": []
+  },
+  "sdss_dr20_allspec": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+sdss_id%2Cra%2Cdec+FROM+allspec+WHERE+ra+BETWEEN+149.8339+AND+149.8396+AND+dec+BETWEEN+60.0683+AND+60.0712+AND+dbo.fDistanceArcMinEq%28ra%2Cdec%2C149.8367535%2C60.0697774%29%3C%3D0.08333333333333333&format=csv",
+    "cache": "data/cache/24ff9bf4c3b6310ab85c12451bb1800dc4a8ab633cc19970b847568a198b1a38.novelty",
+    "sha256": "ff72f8f42b70a334e73f886cfa964a3790cf8790543d6b5ce466895dcaa07dfb",
+    "fetched_utc": "2026-12-15T16:51:30+00:00",
+    "status": "ok",
+    "data": []
+  },
+  "sdss_dr16_image": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=V%2F154%2Fsdss16&-c=149.8367535%2B60.0697774&-c.rs=5&-out=objID%2CRA_ICRS%2CDE_ICRS%2CSDSS16%2CSpecObjID%2Cclass%2Cumag%2Ce_umag%2Cgmag%2Ce_gmag%2Crmag%2Ce_rmag%2Cimag%2Ce_imag%2Czmag%2Ce_zmag%2Cclean&-out.add=_RAJ2000%2C_DEJ2000&-out.max=unlimited",
+    "cache": "data/cache/f0171b598def6bf9696acfbeb19f479d09d0cd18f9dc1ecbf6c028b13038f44b.novelty",
+    "sha256": "dcc818715b2374af23b79e403cb78ad3f997ff488b519271e7596459619fd228",
+    "fetched_utc": "2026-12-15T16:44:29+00:00",
+    "status": "ok",
+    "data": {
+      "V/154/sdss16": {
+        "description": "* output of the SDSS photometric catalog",
+        "rows": [
+          {
+            "_RAJ2000": "149.83671727",
+            "_DEJ2000": "60.06977199",
+            "objID": "1237651066272153884",
+            "RA_ICRS": "149.836717",
+            "DE_ICRS": "60.069772",
+            "SDSS16": "SDSS J095920.81+600411.1",
+            "class": "6",
+            "umag": "21.629",
+            "e_umag": "0.143",
+            "gmag": "20.411",
+            "e_gmag": "0.024",
+            "rmag": "20.386",
+            "e_rmag": "0.032",
+            "imag": "20.489",
+            "e_imag": "0.045",
+            "zmag": "20.713",
+            "e_zmag": "0.205",
+            "clean": "0",
+            "arcsec": 0.06792828541404661
+          },
+          {
+            "_RAJ2000": "149.83671626",
+            "_DEJ2000": "60.06977204",
+            "objID": "1237651066272153885",
+            "RA_ICRS": "149.836717",
+            "DE_ICRS": "60.069772",
+            "SDSS16": "SDSS J095920.81+600411.1",
+            "class": "6",
+            "umag": "21.629",
+            "e_umag": "0.143",
+            "gmag": "20.411",
+            "e_gmag": "0.024",
+            "rmag": "20.386",
+            "e_rmag": "0.032",
+            "imag": "20.489",
+            "e_imag": "0.045",
+            "zmag": "20.712",
+            "e_zmag": "0.205",
+            "clean": "0",
+            "arcsec": 0.06961812042952939
+          },
+          {
+            "_RAJ2000": "149.83666944",
+            "_DEJ2000": "60.06974256",
+            "objID": "1237651250954764575",
+            "RA_ICRS": "149.836669",
+            "DE_ICRS": "60.069743",
+            "SDSS16": "SDSS J095920.80+600411.0",
+            "class": "6",
+            "umag": "21.594",
+            "e_umag": "0.128",
+            "gmag": "20.496",
+            "e_gmag": "0.025",
+            "rmag": "20.43",
+            "e_rmag": "0.033",
+            "imag": "20.542",
+            "e_imag": "0.047",
+            "zmag": "20.491",
+            "e_zmag": "0.182",
+            "clean": "0",
+            "arcsec": 0.19628754013533026
+          },
+          {
+            "_RAJ2000": "149.83666867",
+            "_DEJ2000": "60.06974277",
+            "objID": "1237651250954764576",
+            "RA_ICRS": "149.836669",
+            "DE_ICRS": "60.069743",
+            "SDSS16": "SDSS J095920.80+600411.0",
+            "class": "6",
+            "umag": "21.594",
+            "e_umag": "0.128",
+            "gmag": "20.497",
+            "e_gmag": "0.025",
+            "rmag": "20.43",
+            "e_rmag": "0.033",
+            "imag": "20.543",
+            "e_imag": "0.048",
+            "zmag": "20.491",
+            "e_zmag": "0.182",
+            "clean": "1",
+            "arcsec": 0.1968738165374384
+          },
+          {
+            "_RAJ2000": "149.83671997",
+            "_DEJ2000": "60.06974829",
+            "objID": "1237651250954830033",
+            "RA_ICRS": "149.83672",
+            "DE_ICRS": "60.069748",
+            "SDSS16": "SDSS J095920.81+600411.0",
+            "class": "6",
+            "umag": "21.603",
+            "e_umag": "0.128",
+            "gmag": "20.482",
+            "e_gmag": "0.025",
+            "rmag": "20.429",
+            "e_rmag": "0.032",
+            "imag": "20.526",
+            "e_imag": "0.047",
+            "zmag": "20.435",
+            "e_zmag": "0.172",
+            "clean": "0",
+            "arcsec": 0.12086957330453345
+          }
+        ]
+      }
+    }
+  },
+  "diagnostics": {
+    "pm_mas_yr": 2.4488710574061643,
+    "pm_error_mas_yr": 0.41178250094761076,
+    "bp_rp_error_mag": 0.13808532147055294,
+    "sdss_objID": "1237651250954764576",
+    "u_g": 1.0970000000000013,
+    "u_g_error": 0.13041855696180663,
+    "g_r": 0.06700000000000017,
+    "g_r_error": 0.041400483088968904
+  },
+  "galex": {
+    "url": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Galex.Catalog%22%2C%22params%22%3A%7B%22ra%22%3A149.8367535%2C%22dec%22%3A60.0697774%2C%22radius%22%3A0.001388888888888889%7D%2C%22format%22%3A%22json%22%7D",
+    "cache": "data/cache/249a33e47975d1b1cf10864d2da9c121b0241e8bb9b24c7ee5f03675b7a677ce.novelty",
+    "sha256": "3edd1da3bae2fe01ac658bfc6ca5c3b4c28d6ac780e9e4ff3dbe773f61f66e73",
+    "fetched_utc": "2026-12-15T16:41:47+00:00",
+    "status": "ok",
+    "data": []
+  },
+  "ofek_table5": {
+    "url": "https://arxiv.org/pdf/2007.01537",
+    "cache": "data/cache/1c709d9b3f1379f391828365b9fb61a2cac18ab55ed00901411a604e41ca1bc7.novelty",
+    "sha256": "7cc992509f36dc6e37a034038f698da930cbfe69d7b33391cc396b65ed8d34f2",
+    "fetched_utc": "2026-12-15T16:42:15+00:00",
+    "status": "ok",
+    "data": {
+      "checked": 8,
+      "within_radius": 0,
+      "nearest_arcsec": 198584.171283921
+    }
+  },
+  "ofek_full": {
+    "url": "https://euler1.weizmann.ac.il/catsHTM/",
+    "status": "unknown",
+    "reason": "Connection reset",
+    "cache": "data/cache/0acb81cd6de36a37ff0a44632ea39fcc02ff042b8038b540084a11e145ed6dbf.novelty-failure",
+    "fetched_utc": "2026-12-15T16:46:58+00:00"
+  },
+  "registry_titles": {
+    "url": "https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+ivoid%2Cres_title+FROM+rr.resource+WHERE+1%3Divo_nocasematch%28res_title%2C%27%25ZTF%25%27%29+AND+%281%3Divo_nocasematch%28res_title%2C%27%25SRS%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25Ofek%25%27%29+OR+1%3Divo_nocasematch%28res_title%2C%27%25million+variable%25%27%29%29",
+    "cache": "data/cache/588a5e18b9e6b070c938a45ecd52358eba0d364f19b511aae86668a42e788aa7.novelty",
+    "sha256": "c46520929e959b7ea5557fad0616b9379ef6f04132cd8aa5d7b9a6f1a895f777",
+    "fetched_utc": "2026-12-15T16:43:33+00:00",
+    "status": "ok",
+    "data": []
+  },
+  "irsa_tables": {
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name%2Cdescription+FROM+tap_schema.tables+WHERE+table_name+LIKE+%27%25ztf%25%27+OR+table_name+LIKE+%27%25srs%25%27",
+    "cache": "data/cache/883ef6852182f1fbe809cb9617fa68802d5a5dfa7fadd47169fa55fee1ec09ed.novelty",
+    "sha256": "5d1440f66ae3d570baaee44d83bbb3d0f3e0331a160dca4c3b0f4c0fa4441901",
+    "fetched_utc": "2026-12-15T16:42:39+00:00",
+    "status": "ok",
+    "data": [
+      {
+        "table_name": "ztf.ztf_current_meta_sci",
+        "description": "ZTF Science Exposure Images"
+      },
+      {
+        "table_name": "ztf.ztf_current_meta_ref",
+        "description": "ZTF Reference (coadd) Images"
+      },
+      {
+        "table_name": "ztf.ztf_current_meta_raw",
+        "description": "ZTF Raw Metadata Table"
+      },
+      {
+        "table_name": "ztf.ztf_current_meta_cal",
+        "description": "ZTF Calibration Metadata Table"
+      },
+      {
+        "table_name": "ztf.ztf_current_meta_deep",
+        "description": "ZTF Deep Reference Images"
+      },
+      {
+        "table_name": "ztf.ztf_current_path_sci",
+        "description": "ZTF Science Product Paths"
+      },
+      {
+        "table_name": "ztf.ztf_current_path_ref",
+        "description": "ZTF Reference Product Paths"
+      },
+      {
+        "table_name": "ztf.ztf_current_path_raw",
+        "description": "ZTF Raw Product Paths"
+      },
+      {
+        "table_name": "ztf.ztf_current_path_cal",
+        "description": "ZTF Calibration Product Paths"
+      },
+      {
+        "table_name": "ztf.ztf_current_path_deep",
+        "description": "ZTF Deep Reference Product Paths"
+      },
+      {
+        "table_name": "ztf_objects_dr24",
+        "description": "ZTF DR24 Objects"
+      },
+      {
+        "table_name": "ztf_objects_dr23",
+        "description": "ZTF DR23 Objects"
+      },
+      {
+        "table_name": "ztf_objects_dr22",
+        "description": "ZTF DR22 Objects"
+      },
+      {
+        "table_name": "ztf_objects_dr21",
+        "description": "ZTF DR21 Objects"
+      },
+      {
+        "table_name": "ztf_objects_dr20",
+        "description": "ZTF DR20 Objects"
+      }
+    ]
+  },
+  "ztf_srs": {
+    "status": "unknown",
+    "reason": "No separate catalogue endpoint identified"
+  },
+  "ps1_dr1": {
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr1/mean.csv?ra=149.8367535&dec=60.0697774&radius=0.001388888888888889&columns=%5BobjID%2CraMean%2CdecMean%2CnDetections%2CgMeanPSFMag%2CgMeanPSFMagErr%2CrMeanPSFMag%2CrMeanPSFMagErr%5D",
+    "cache": "data/cache/164b333dc36b55cf4ccd703037ed441122c61cefc81bfd91f2dee4b3595e7ad5.novelty",
+    "sha256": "ef42d252c90ab8d6ccc911cc3a59b37cdefd9922e7390b9b4e5ae108f9748b73",
+    "fetched_utc": "2026-12-15T16:49:21+00:00",
+    "status": "ok",
+    "data": [
+      {
+        "objID": "180081498351755152",
+        "raMean": "149.83519603",
+        "decMean": "60.07037418",
+        "nDetections": "1",
+        "gMeanPSFMag": "-999.0",
+        "gMeanPSFMagErr": "-999.0",
+        "rMeanPSFMag": "-999.0",
+        "rMeanPSFMagErr": "-999.0",
+        "arcsec": 3.5272782400728744
+      },
+      {
+        "objID": "180081498367614469",
+        "raMean": "149.83670943",
+        "decMean": "60.06975514",
+        "nDetections": "61",
+        "gMeanPSFMag": "20.47879981994629",
+        "gMeanPSFMagErr": "0.027170000597834587",
+        "rMeanPSFMag": "20.460500717163086",
+        "rMeanPSFMagErr": "0.03366699814796448",
+        "arcsec": 0.11264044024637161
+      },
+      {
+        "objID": "180081498373874252",
+        "raMean": "149.83741021",
+        "decMean": "60.06961202",
+        "nDetections": "1",
+        "gMeanPSFMag": "-999.0",
+        "gMeanPSFMagErr": "-999.0",
+        "rMeanPSFMag": "-999.0",
+        "rMeanPSFMagErr": "-999.0",
+        "arcsec": 1.3213204377204957
+      }
+    ]
+  },
+  "ps1_target": {
+    "objID": "180081498367614469",
+    "g_r": 0.018299102783203125,
+    "g_r_error": 0.04326286741284465
+  },
+  "zvar": {
+    "url": "https://api.zvar.caltech.edu/imdiff/object/180081498367614469",
+    "status": "unknown",
+    "reason": "HTTP 401",
+    "cache": "data/cache/ed188b2c7a8414cb566557239bf8a3ad24e79352994d26ff6b42bd2348bd8714.novelty-failure",
+    "fetched_utc": "2026-12-15T16:47:01+00:00"
+  }
+}
