@@ -23,6 +23,8 @@ The search on 15 December 2026 used a 5″ radius about (149.8367535°, +60.0697
 
 ## Positional and colour checks
 
+For the wider [TESS crowding check](817103200000099_v2.json), the CfA VizieR Gaia DR3 cone returned the target and five neighbours in 60″. The initial ESA and Strasbourg requests for that wider field failed and their results are unknown. ESA separately returned the successful 5″ source and variability checks above.
+
 The [PS1 DR1](https://catalogs.mast.stsci.edu/panstarrs/) source at 0.113″ has 61 detections and g−r = 0.018 ± 0.043 mag. Two other rows have just one detection each and no usable mean g or r. SCoPe’s PS1 identifier differs in its last digit, consistent with rounding a long integer. The Gaia ID and sky coordinates support the association. [SDSS DR16 imaging](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=V/154/sdss16) has five near-coincident rows within 0.20″. Only one is marked clean. Its stellar image has model colours u−g = 1.097 ± 0.130 and g−r = 0.067 ± 0.041 mag.
 
 Gaia gives BP−RP = 0.139 ± 0.138 mag, total proper motion 2.45 ± 0.41 mas/yr and parallax −0.36 ± 0.50 mas. The motion error includes the reported covariance. Colour errors propagate independent catalogue uncertainties and omit variability and calibration systematics. These are observed colours, without an extinction correction.

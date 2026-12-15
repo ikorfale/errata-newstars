@@ -31,6 +31,8 @@ The first command searches one tile. Append `--extra-tile RA DEC` for an adjacen
 
 See [the audit and reproduction commands](ASTRA_NOTES.md) for thresholds, limitations, independent checks and the distinction between a blind search peak and its daily alternatives.
 
+The [follow-up audit](ASTRA_NOTES_2.md) compares the three Ursa Major periods and tests an optional [seasonal period estimator](results/recall_v2/README.md) on the same blind searches. The [candidate report](results/followup/817103200000099_v2.md) includes the earlier SCoPe listing and an observing plan.
+
 ## Reading a candidate row
 
 - IRSA applies `BAD_CATFLAGS_MASK=32768`. The local cut requires zero catflags, finite HJD, magnitude and coordinates, and a finite positive magnitude error. At least 80 observations must survive in the same object and filter. [IRSA light curve service](https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves)
