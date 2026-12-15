@@ -13,6 +13,24 @@ python -m pytest -q
 
 Give J2000 RA and Dec in decimal degrees. Requests run sequentially. The package reuses raw IRSA CSV and VizieR VOTable responses in `data/cache/`, keyed by the complete request URL. Each cone writes `results/<ra>_<dec>_<radius>as/candidates.csv` and a two-cycle phase plot for each qualifying object and filter.
 
+## Differential field search
+
+For a new search, use the differential screen. Coordinates are J2000 degrees and both radii are in arcminutes. The default tile radius is 0.75′. The existing `newstars.cli` commands retain their original behavior.
+
+```bash
+/home/board/venv/bin/python -m newstars.screen 75 30 .75
+NEWSTARS_CACHE_ONLY=1 /home/board/venv/bin/python -m newstars.screen 291 45 2.14286
+```
+
+The first command searches one tile. Append `--extra-tile RA DEC` for an adjacent equal-sized cone on the same detector. The second command replays the cached Kepler cap without fetching missing tiles. Every run writes to `results/differential_<ra>_<dec>_<radius>am/` for its primary cap, so rerunning with different extra tiles replaces that report.
+
+* `stages.json` records the requested footprint, missed tiles, first rejection reasons and catalogue coverage.
+* `screen.csv` contains every eligible input curve. The amplitude columns are semi-amplitudes in magnitudes at the undoubled LS period. A signed locked amplitude tests whether a nearby second filter follows the same phase.
+* `candidates.csv` includes all photometric survivors. Only `classification=candidate` passes the catalogue and blend checks. Treat missing catalogue coverage as unresolved.
+* `recall.csv` scores periodic VSX stars before the novelty cut at 0.1% relative to the nearest of P/2, P or 2P.
+
+See [the audit and reproduction commands](ASTRA_NOTES.md) for thresholds, limitations, independent checks and the distinction between a blind search peak and its daily alternatives.
+
 ## Reading a candidate row
 
 - IRSA applies `BAD_CATFLAGS_MASK=32768`. The local cut requires zero catflags, finite HJD, magnitude and coordinates, and a finite positive magnitude error. At least 80 observations must survive in the same object and filter. [IRSA light curve service](https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves)
