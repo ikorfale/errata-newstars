@@ -1,0 +1,6 @@
+{
+  "request_date": "2026-12-15T16:39:15",
+  "request": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=B%2Fvsx%2Fvsx&-c=291.0000000%2B45.0000000&-c.rm=40.0&-out.all=1&-out.max=unlimited",
+  "catalogue": "Variable Star indeX, Version 2026-10-18 (\\originalcolumnnames)",
+  "cache_file": "db34398f1c097069d925111309f45f61c7da280959f7d4fa1f64eefa7fd3a93b.xml"
+}
