@@ -34,3 +34,18 @@ def test_joint_scan_checks_beyond_initial_frequency_ceiling():
     ranked = twins(curves, 1/(20.4-1/.99726958))
     assert abs(1/ranked[0]["period"]-20.4) < .0002
     assert ranked[0]["shift"] == 1
+
+
+def test_ps1_quality_and_astrometric_selection():
+    from astropy.coordinates import SkyCoord
+    from scripts.followup import photometry
+    # One valid point followed by a positional mismatch, low S/N,
+    # contamination flag, poor PSF quality and missing uncertainty.
+    c = Table(dict(ra=[40., 40.01, 40., 40., 40., 40.], dec=np.zeros(6),
+                   infoFlag=[0, 0, 0, 128, 0, 0], psfQfPerfect=[1., 1., 1., 1., .5, 1.],
+                   psfFlux=[10., 10., 4., 10., 10., 10.], psfFluxErr=[1., 1., 1., 1., 1., 0.],
+                   obsTime=56500.5+np.arange(6), filterID=[1, 2, 3, 4, 5, 5]))
+    t, mag, err, band, night = photometry(c, SkyCoord(40., 0., unit="deg"))
+    assert band.tolist() == [1] and night.tolist() == [56500]
+    assert abs(t[0]-2456501.) < .006
+    assert mag[0] == pytest.approx(6.4) and err[0] > .1
