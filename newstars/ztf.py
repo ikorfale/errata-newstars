@@ -57,7 +57,7 @@ def tiles(centre, radius, limit=2.):
             yield centre.directional_offset_by(360*j/count*u.deg, distance*u.arcmin), limit
 
 
-def fetch_field(ra, dec, radius, min_points, tile=2.):
+def fetch_field(ra, dec, radius, min_points, tile=2., *, extra_tiles=()):
     if not (0 <= ra < 360 and -90 <= dec <= 90 and 0 < radius <= 10800):
         raise ValueError("Invalid field centre or radius")
     centre = SkyCoord(ra, dec, unit="deg")
@@ -68,7 +68,10 @@ def fetch_field(ra, dec, radius, min_points, tile=2.):
     # and counted (13.12: 12 stalled tiles x ~17 min of retries outlived a 3 h job with no output).
     budget = float(os.environ.get("NEWSTARS_FIELD_BUDGET", "inf"))
     start = time.monotonic()
+    if tile <= 0 or (extra_tiles and radius != tile):
+        raise ValueError("Use a positive tile size and equal-radius cones for a mosaic")
     plan = list(tiles(centre, radius, tile))
+    plan.extend((SkyCoord(x, y, unit="deg"), tile) for x, y in extra_tiles)
     for i, (pos, size) in enumerate(plan, 1):
         ra_, dec_ = float(pos.ra.deg), float(pos.dec.deg)
         hit = is_cached(ra_, dec_, size*60)

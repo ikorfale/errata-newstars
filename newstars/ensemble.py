@@ -126,3 +126,29 @@ def time_replication(c, period):
     early, late = np.array_split(np.argsort(c["hjd"]), 2)
     return np.minimum(locked_snr(c[early], c[late], period),
                       locked_snr(c[late], c[early], period))
+
+
+def local_snr(c, period, phase):
+    """Test a frozen phase allowing a different zero point in each time block.
+
+    Nightly sampling can turn slow, correlated drift into coherent daily peaks
+    in *both* filters. Project both the signal template and data off the same
+    weighted block means, so only variation inside blocks supplies evidence.
+    """
+    t, y, e = (np.asarray(c[col], float) for col in ("hjd", "mag", "magerr"))
+    block = np.floor((t - t.min()) / max(10., 5*period)).astype(int)
+    w = 1/e**2
+    totals = np.bincount(block, weights=w)
+
+    def residual(z):
+        return z - np.bincount(block, weights=w*z)[block]/totals[block]
+
+    x = residual(np.cos(2*np.pi*(t-2450000.)/period - phase))
+    y = residual(y)
+    denom = np.sum(w*x**2)
+    dof = len(y) - np.count_nonzero(totals) - 1
+    if dof <= 0 or denom <= 1e-12 * w.sum():
+        return np.nan
+    amplitude = np.sum(w*x*y)/denom
+    variance = max(1., np.sum(w*(y-amplitude*x)**2)/dof)
+    return amplitude * np.sqrt(denom/variance)
