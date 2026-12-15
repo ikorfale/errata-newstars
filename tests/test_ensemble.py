@@ -66,3 +66,20 @@ def test_phase_stability_and_degenerate_fit():
     y[t > 60] *= -1
     assert time_replication(curve(t, 15+y, "zg"), 1.23) < 0
     assert np.isnan(wave(curve(np.zeros(300), 15+y, "zg"), 1.23).snr)
+
+
+def test_correction_audit_compares_only_shared_epochs():
+    from scripts.calibration_audit import compare
+    t = np.arange(160)
+    p = 7.25
+    zp = .02*np.cos(2*np.pi*t/p)
+    stars = {(i, "zr"): curve(t, 15+i+zp, "zr") for i in range(6)}
+    # Five other references on the first 120 dates, only four afterwards.
+    stars[5, "zr"] = stars[5, "zr"][:120]
+    stars[0, "zr"]["mag"][120:] += .03
+    summary, rows = compare(stars, {0: ("synthetic", p)})
+    assert rows[0]["common_epochs"] == 120
+    np.testing.assert_allclose(rows[0]["raw_mmag"], 20., atol=1e-10)
+    assert rows[0]["correction_only_mmag"] < 1e-10
+    assert summary["all"]["lower_scatter"] == 6
+    assert "raw_index" not in stars[0, "zr"].colnames
