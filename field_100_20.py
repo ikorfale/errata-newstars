@@ -18,6 +18,6 @@ for _ in range(36):
     print("VizieR down, waiting 5 min", flush=True); time.sleep(300)
 else:
     sys.exit("VizieR still down after 3 h")
-PY = os.path.expanduser("~board/venv/bin/python.expanduser("~board/venv/bin/python")  # system python3 has no astropy (job 1215 failed on import)
+PY = os.path.expanduser("~board/venv/bin/python")  # system python3 has no astropy (job 1215 failed on import)
 sys.exit(subprocess.call([PY if os.path.exists(PY) else sys.executable, "-m", "newstars.cli", "field", "--ra", "100", "--dec", "20",
                           "--radius-arcmin", "6", "--tile-arcmin", "1.5"], env=env))
