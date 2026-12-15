@@ -47,6 +47,9 @@ def download(url, params, *, kind):
                 if attempt == attempts - 1:
                     raise
                 time.sleep(30 * (attempt + 1))
+        if kind == "xml" and b'INFO ID="Error"' in body[:4000]:
+            # VizieR reports a down backend inside a 200 VOTable; never cache that as an answer.
+            raise RuntimeError(f"service error, not cached: {body[:4000].decode(errors='replace')[-300:]}")
         with NamedTemporaryFile(dir=directory, delete=False) as temp:
             temp.write(body)
         os.replace(temp.name, path)
